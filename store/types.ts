@@ -1,8 +1,44 @@
-/**
- * Base entity types for the app store.
- *
- * The skeleton phase will extend this file with app-specific entity
- * interfaces derived from the development plan's data model.
- */
+export interface Preferences {
+  theme: 'dark';
+}
 
-export interface Preferences {}
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  company: string;
+  avatarUrl?: string;
+}
+
+export interface Agent {
+  id: string;
+  name: string;
+  description: string;
+  status: 'active' | 'idle' | 'error';
+  icon: string;
+  category: string;
+  lastActive?: string;
+}
+
+export interface Message {
+  id: string;
+  content: string;
+  role: 'user' | 'assistant';
+  timestamp: string;
+}
+
+export interface KPI {
+  id: string;
+  label: string;
+  value: string;
+  change: number;
+  icon: string;
+}
+
+export interface ActivityItem {
+  id: string;
+  title: string;
+  description: string;
+  timestamp: string;
+  type: 'agent' | 'report' | 'alert' | 'task';
+}

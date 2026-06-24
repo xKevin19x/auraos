@@ -1,24 +1,25 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import type { Preferences } from './types';
 
-interface PreferencesSlice {
-  preferences: Preferences;
+interface AppState {
+  theme: 'dark';
+  onboardingComplete: boolean;
+  setOnboardingComplete: (value: boolean) => void;
 }
 
-export type AppStore = PreferencesSlice;
-
-export const useAppStore = create<AppStore>()(
+export const useAppStore = create<AppState>()(
   persist(
     (set) => ({
-      preferences: {},
+      theme: 'dark' as const,
+      onboardingComplete: false,
+      setOnboardingComplete: (value: boolean) => set({ onboardingComplete: value }),
     }),
     {
       name: 'app-storage',
       storage: createJSONStorage(() => AsyncStorage),
       partialize: (state) => ({
-        preferences: state.preferences,
+        onboardingComplete: state.onboardingComplete,
       }),
     }
   )
