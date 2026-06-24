@@ -1,9 +1,12 @@
+import { useState, useCallback } from 'react';
 import { View, Text, ScrollView, StyleSheet, Pressable } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { MetricCard } from '@/components/reports/metric-card';
 import { Card } from '@/components/ui/card';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
+
+const periods = ['7j', '30j', '90j', '12m'] as const;
 
 const metrics = [
   {
@@ -69,6 +72,11 @@ const insights = [
 
 export default function ReportsScreen() {
   const insets = useSafeAreaInsets();
+  const [selectedPeriod, setSelectedPeriod] = useState(1);
+
+  const handlePeriodChange = useCallback((index: number) => {
+    setSelectedPeriod(index);
+  }, []);
 
   return (
     <ScrollView
@@ -87,16 +95,16 @@ export default function ReportsScreen() {
       {/* Period selector */}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }}>
         <View style={styles.periodRow}>
-          {['7j', '30j', '90j', '12m'].map((period, index) => (
+          {periods.map((period, index) => (
             <Pressable
               key={period}
-              style={[styles.periodChip, index === 1 && styles.periodChipActive]}
-              onPress={() => {}}
+              style={[styles.periodChip, index === selectedPeriod && styles.periodChipActive]}
+              onPress={() => handlePeriodChange(index)}
             >
               <Text
                 style={[
                   styles.periodText,
-                  index === 1 && styles.periodTextActive,
+                  index === selectedPeriod && styles.periodTextActive,
                 ]}
               >
                 {period}

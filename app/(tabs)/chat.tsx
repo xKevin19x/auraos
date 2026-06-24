@@ -3,6 +3,7 @@ import {
   View,
   Text,
   FlatList,
+  Pressable,
   StyleSheet,
   ActivityIndicator,
 } from 'react-native';
@@ -16,12 +17,16 @@ import type { Message } from '@/store/types';
 
 export default function ChatScreen() {
   const insets = useSafeAreaInsets();
-  const { messages, isTyping, sendMessage } = useChatStore();
+  const { messages, isTyping, sendMessage, clearMessages } = useChatStore();
   const flatListRef = useRef<FlatList>(null);
 
   const handleSend = useCallback((content: string) => {
     sendMessage(content);
   }, [sendMessage]);
+
+  const handleClear = useCallback(() => {
+    clearMessages();
+  }, [clearMessages]);
 
   useEffect(() => {
     if (messages.length > 0) {
@@ -68,6 +73,11 @@ export default function ChatScreen() {
             {isTyping ? 'En train de réfléchir...' : 'En ligne'}
           </Text>
         </View>
+        {messages.length > 0 && (
+          <Pressable onPress={handleClear} style={styles.clearButton}>
+            <Ionicons name="trash-outline" size={18} color={Colors.textSecondary} />
+          </Pressable>
+        )}
       </View>
 
       {/* Messages */}
@@ -129,7 +139,16 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   headerText: {
+    flex: 1,
     gap: 2,
+  },
+  clearButton: {
+    width: 36,
+    height: 36,
+    borderRadius: 18,
+    backgroundColor: Colors.surface,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   headerTitle: {
     ...Typography.headline,

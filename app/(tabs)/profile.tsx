@@ -1,5 +1,5 @@
 import { useCallback } from 'react';
-import { View, Text, ScrollView, Pressable, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, Pressable, StyleSheet, Alert, Platform } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -30,6 +30,14 @@ const supportItems: MenuItem[] = [
   { id: '8', icon: 'document-text-outline', label: 'Conditions d\'utilisation' },
 ];
 
+function showAlert(title: string, message: string) {
+  if (Platform.OS === 'web') {
+    window.alert(`${title}\n${message}`);
+  } else {
+    Alert.alert(title, message);
+  }
+}
+
 export default function ProfileScreen() {
   const insets = useSafeAreaInsets();
   const router = useRouter();
@@ -39,6 +47,22 @@ export default function ProfileScreen() {
     logout();
     router.replace('/(auth)/login');
   }, [logout, router]);
+
+  const handleEditProfile = useCallback(() => {
+    showAlert('Modifier le profil', 'L\'éditeur de profil sera disponible dans une prochaine mise à jour.');
+  }, []);
+
+  const handleUpgrade = useCallback(() => {
+    showAlert('Upgrade Plan', 'Les plans premium seront disponibles prochainement. Vous serez notifié de leur disponibilité.');
+  }, []);
+
+  const handleSettingPress = useCallback((_id: string, label: string) => {
+    showAlert(label, `Le paramètre "${label}" sera configurable dans une prochaine mise à jour.`);
+  }, []);
+
+  const handleSupportPress = useCallback((label: string) => {
+    showAlert(label, 'Notre équipe support vous répondra sous 24h. Contactez-nous à support@aura-os.io');
+  }, []);
 
   return (
     <ScrollView
@@ -62,7 +86,7 @@ export default function ProfileScreen() {
             <Text style={styles.userEmail}>{user?.email ?? 'email@exemple.com'}</Text>
             <Text style={styles.userCompany}>{user?.company ?? 'Entreprise'}</Text>
           </View>
-          <Pressable style={styles.editButton} onPress={() => {}}>
+          <Pressable style={styles.editButton} onPress={handleEditProfile}>
             <Ionicons name="pencil-outline" size={16} color={Colors.primaryLight} />
           </Pressable>
         </View>
@@ -78,7 +102,7 @@ export default function ProfileScreen() {
               <Text style={styles.planDesc}>5 agents actifs inclus</Text>
             </View>
           </View>
-          <Pressable style={styles.upgradeButton} onPress={() => {}}>
+          <Pressable style={styles.upgradeButton} onPress={handleUpgrade}>
             <Text style={styles.upgradeText}>Upgrade</Text>
           </Pressable>
         </View>
@@ -90,7 +114,7 @@ export default function ProfileScreen() {
         <Card>
           {settingsItems.map((item, index) => (
             <View key={item.id}>
-              <Pressable style={styles.menuItem} onPress={() => {}}>
+              <Pressable style={styles.menuItem} onPress={() => handleSettingPress(item.id, item.label)}>
                 <Ionicons name={item.icon} size={20} color={Colors.textSecondary} />
                 <Text style={styles.menuLabel}>{item.label}</Text>
                 <View style={styles.menuRight}>
@@ -110,7 +134,7 @@ export default function ProfileScreen() {
         <Card>
           {supportItems.map((item, index) => (
             <View key={item.id}>
-              <Pressable style={styles.menuItem} onPress={() => {}}>
+              <Pressable style={styles.menuItem} onPress={() => handleSupportPress(item.label)}>
                 <Ionicons name={item.icon} size={20} color={Colors.textSecondary} />
                 <Text style={styles.menuLabel}>{item.label}</Text>
                 <Ionicons name="chevron-forward" size={16} color={Colors.textMuted} />
