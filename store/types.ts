@@ -2,6 +2,16 @@ export interface Preferences {
   theme: 'dark';
 }
 
+export interface BusinessProfile {
+  domain: string;
+  company_size: string;
+  challenges: string[];
+  goals: string[];
+  recommended_agents: string[];
+  recommended_kpis: string[];
+  conversation_summary: string;
+}
+
 export interface User {
   id: string;
   name: string;

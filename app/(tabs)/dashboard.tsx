@@ -1,183 +1,93 @@
-import { useCallback } from 'react';
-import { View, Text, ScrollView, StyleSheet, Pressable } from 'react-native';
+import { useEffect, useCallback, useMemo } from 'react';
+import {
+  View,
+  Text,
+  ScrollView,
+  StyleSheet,
+  Pressable,
+  ActivityIndicator,
+  RefreshControl,
+} from 'react-native';
 import { Image } from 'expo-image';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Colors } from '@/lib/theme';
-import { Svg, Path, Circle, Polyline } from 'react-native-svg';
+import { useDashboardStore, type DashboardKPI, type QuickAction, type AuraInsight, type ActiveAgent } from '@/store/dashboardStore';
+import { Colors, Spacing, BorderRadius, Typography } from '@/lib/theme';
 
 const auraLogo = require('@/assets/aura-logo.png');
 
-// ─── KPI Data ────────────────────────────────────────────────────────────────
-const kpiCards = [
-  {
-    label: 'Chiffre d\'affaires (mois)',
-    value: '12,45M',
-    unit: 'FCFA',
-    change: '18,6% vs mois dernier',
-    color: '#10B981',
-  },
-  {
-    label: 'Production du jour',
-    value: '24,8',
-    unit: 'Tonnes',
-    change: '12,4% vs hier',
-    color: '#F59E0B',
-  },
-  {
-    label: 'Surface cultivée',
-    value: '520',
-    unit: 'ha',
-    change: '2 nouvelles parcelles',
-    color: '#3B82F6',
-  },
-  {
-    label: 'Rendement moyen',
-    value: '4,2',
-    unit: 'T/ha',
-    change: '7,1% vs saison passée',
-    color: '#A78BFA',
-  },
-];
-
-const miniKpis = [
-  { label: 'Animaux en bonne santé', value: '642', extra: '/ 700', subtitle: '92% du troupeau', icon: 'fitness' as const, iconColor: '#3B82F6' },
-  { label: 'Alertes actives', value: '7', extra: '', subtitle: 'Voir les alertes', icon: 'warning' as const, iconColor: '#F59E0B', hasLink: true },
-  { label: 'Tâches en cours', value: '12', extra: '', subtitle: 'Voir toutes', icon: 'briefcase' as const, iconColor: '#3B82F6', hasLink: true },
-  { label: 'Agents IA actifs', value: '9', extra: '', subtitle: 'Voir tous', icon: 'hardware-chip' as const, iconColor: '#A78BFA', hasLink: true },
-];
-
-const tasks = [
-  { title: 'Irrigation parcelle 8 (Maïs)', badge: 'Urgent', badgeColor: '#EF4444' },
-  { title: 'Traitement tomates - Parcelle 3', badge: 'Important', badgeColor: '#F59E0B' },
-  { title: 'Révision tracteur T-24', badge: 'Important', badgeColor: '#F59E0B' },
-  { title: 'Vaccination troupeau bovin', badge: 'Planifié', badgeColor: '#3B82F6' },
-  { title: 'Livraison engrais commandés', badge: 'Planifié', badgeColor: '#3B82F6' },
-];
-
-const donutData = [
-  { label: 'Maïs', value: 35.4, pct: '40%', color: '#3B82F6' },
-  { label: 'Riz', value: 18.7, pct: '21%', color: '#10B981' },
-  { label: 'Tomates', value: 14.3, pct: '16%', color: '#F59E0B' },
-  { label: 'Oignons', value: 9.6, pct: '11%', color: '#EC4899' },
-  { label: 'Mangues', value: 6.1, pct: '7%', color: '#A78BFA' },
-  { label: 'Autres', value: 3.5, pct: '5%', color: '#6B7280' },
-];
-
-// ─── Mini Chart Component ────────────────────────────────────────────────────
-function SparklineChart({ color }: { color: string }) {
-  const points = [
-    [0, 28], [8, 24], [16, 26], [24, 18], [32, 20], [40, 14], [48, 16], [56, 10], [64, 12], [72, 6], [80, 8],
-  ];
-  const pathData = points.map((p, i) => `${i === 0 ? 'M' : 'L'}${p[0]},${p[1]}`).join(' ');
-
-  return (
-    <Svg width={80} height={30} viewBox="0 0 80 30">
-      <Path d={pathData} stroke={color} strokeWidth={2} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    </Svg>
-  );
-}
-
-// ─── Donut Chart Component ───────────────────────────────────────────────────
-function DonutChart() {
-  const total = 87.6;
-  const radius = 40;
-  const strokeWidth = 14;
-  const center = 50;
-  const circumference = 2 * Math.PI * radius;
-
-  let cumulativePercent = 0;
-  const segments = donutData.map((item) => {
-    const percent = item.value / total;
-    const offset = circumference * cumulativePercent;
-    const length = circumference * percent;
-    cumulativePercent += percent;
-    return { ...item, offset, length };
-  });
-
-  return (
-    <View style={donutStyles.container}>
-      <Svg width={100} height={100} viewBox="0 0 100 100">
-        {segments.map((seg, i) => (
-          <Circle
-            key={i}
-            cx={center}
-            cy={center}
-            r={radius}
-            fill="none"
-            stroke={seg.color}
-            strokeWidth={strokeWidth}
-            strokeDasharray={`${seg.length} ${circumference - seg.length}`}
-            strokeDashoffset={-seg.offset}
-            strokeLinecap="butt"
-            transform={`rotate(-90 ${center} ${center})`}
-          />
-        ))}
-      </Svg>
-      <View style={donutStyles.centerLabel}>
-        <Text style={donutStyles.centerValue}>87,6</Text>
-        <Text style={donutStyles.centerUnit}>Tonnes</Text>
-      </View>
-    </View>
-  );
-}
-
-// ─── Line Chart Component ────────────────────────────────────────────────────
-function RevenueChart() {
-  const revenuePoints = '0,60 15,55 30,50 45,45 60,35 75,30 90,25 105,20 120,22 135,18 150,15';
-  const expensePoints = '0,75 15,72 30,70 45,68 60,65 75,62 90,58 105,55 120,52 135,50 150,48';
-
-  return (
-    <View style={chartStyles.lineChartContainer}>
-      <View style={chartStyles.yAxis}>
-        <Text style={chartStyles.axisLabel}>30M</Text>
-        <Text style={chartStyles.axisLabel}>20M</Text>
-        <Text style={chartStyles.axisLabel}>10M</Text>
-        <Text style={chartStyles.axisLabel}>0</Text>
-      </View>
-      <View style={chartStyles.chartArea}>
-        <Svg width="100%" height={80} viewBox="0 0 150 80" preserveAspectRatio="none">
-          <Polyline points={revenuePoints} fill="none" stroke="#10B981" strokeWidth={1.5} />
-          <Polyline points={expensePoints} fill="none" stroke="#EF4444" strokeWidth={1.5} />
-        </Svg>
-        <View style={chartStyles.xAxis}>
-          <Text style={chartStyles.axisLabel}>Jan</Text>
-          <Text style={chartStyles.axisLabel}>Mar</Text>
-          <Text style={chartStyles.axisLabel}>Mai</Text>
-          <Text style={chartStyles.axisLabel}>Juil</Text>
-          <Text style={chartStyles.axisLabel}>Sept</Text>
-          <Text style={chartStyles.axisLabel}>Nov</Text>
-        </View>
-      </View>
-    </View>
-  );
-}
-
-// ─── Main Dashboard Component ────────────────────────────────────────────────
 export default function DashboardScreen() {
   const insets = useSafeAreaInsets();
   const router = useRouter();
+
+  const {
+    userProfile,
+    dashboardConfig,
+    isLoading,
+    error,
+    fetchDashboard,
+    refresh,
+  } = useDashboardStore();
+
+  useEffect(() => {
+    fetchDashboard();
+  }, [fetchDashboard]);
+
+  const handleRefresh = useCallback(() => {
+    refresh();
+  }, [refresh]);
 
   const handleNotifications = useCallback(() => {
     router.push('/(tabs)/reports');
   }, [router]);
 
-  const handleMenuOpen = useCallback(() => {
+  const handleProfileOpen = useCallback(() => {
     router.push('/(tabs)/profile');
   }, [router]);
 
-  const handleViewDetails = useCallback(() => {
+  const handleQuickAction = useCallback((route: string) => {
+    router.push(route as never);
+  }, [router]);
+
+  const handleAskAura = useCallback(() => {
     router.push('/(tabs)/chat');
   }, [router]);
 
-  const handleViewCalendar = useCallback(() => {
-    router.push('/(tabs)/agents');
-  }, [router]);
+  // Compute greeting based on time of day
+  const greeting = useMemo(() => {
+    const hour = new Date().getHours();
+    if (hour < 12) return 'Bonjour';
+    if (hour < 18) return 'Bon après-midi';
+    return 'Bonsoir';
+  }, []);
 
-  const handleViewStocks = useCallback(() => {
-    router.push('/(tabs)/reports');
-  }, [router]);
+  // Loading state
+  if (isLoading && !dashboardConfig) {
+    return (
+      <View style={[styles.loadingContainer, { paddingTop: insets.top }]}>
+        <ActivityIndicator size="large" color={Colors.primary} />
+        <Text style={styles.loadingText}>Chargement de votre tableau de bord...</Text>
+      </View>
+    );
+  }
+
+  // Error state
+  if (error && !dashboardConfig) {
+    return (
+      <View style={[styles.errorContainer, { paddingTop: insets.top }]}>
+        <Ionicons name="cloud-offline-outline" size={48} color={Colors.textMuted} />
+        <Text style={styles.errorTitle}>Erreur de chargement</Text>
+        <Text style={styles.errorMessage}>{error}</Text>
+        <Pressable style={styles.retryButton} onPress={handleRefresh}>
+          <Text style={styles.retryText}>Réessayer</Text>
+        </Pressable>
+      </View>
+    );
+  }
+
+  const config = dashboardConfig;
+  const profile = userProfile;
 
   return (
     <View style={styles.screen}>
@@ -188,229 +98,320 @@ export default function DashboardScreen() {
           { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 100 },
         ]}
         showsVerticalScrollIndicator={false}
+        refreshControl={
+          <RefreshControl
+            refreshing={isLoading}
+            onRefresh={handleRefresh}
+            tintColor={Colors.primaryLight}
+          />
+        }
       >
         {/* ─── Top Header Bar ───────────────────────────────────────── */}
         <View style={styles.topBar}>
-          <Pressable style={styles.menuButton} onPress={handleMenuOpen}>
+          <Pressable style={styles.menuButton} onPress={handleProfileOpen}>
             <Ionicons name="menu" size={24} color={Colors.textPrimary} />
           </Pressable>
           <Image source={auraLogo} style={styles.topBarLogo} contentFit="contain" />
           <Pressable style={styles.notifButton} onPress={handleNotifications}>
             <Ionicons name="notifications-outline" size={22} color={Colors.textPrimary} />
             <View style={styles.notifBadge}>
-              <Text style={styles.notifBadgeText}>3</Text>
+              <Text style={styles.notifBadgeText}>
+                {config?.insights.length ?? 0}
+              </Text>
             </View>
           </Pressable>
         </View>
 
-        {/* ─── User Greeting + Weather ──────────────────────────────── */}
-        <View style={styles.greetingRow}>
-          <View style={styles.greetingLeft}>
-            <View style={styles.avatarCircle}>
-              <Ionicons name="person" size={28} color="#6B7280" />
+        {/* ─── User Greeting ──────────────────────────────────── */}
+        <View style={styles.greetingSection}>
+          <View style={styles.greetingRow}>
+            <View style={styles.greetingLeft}>
+              <View style={styles.avatarCircle}>
+                {profile?.avatarUrl ? (
+                  <Image
+                    source={{ uri: profile.avatarUrl }}
+                    style={styles.avatarImage}
+                    contentFit="cover"
+                  />
+                ) : (
+                  <Text style={styles.avatarInitial}>
+                    {(profile?.name ?? 'U').charAt(0).toUpperCase()}
+                  </Text>
+                )}
+              </View>
+              <View style={styles.greetingText}>
+                <Text style={styles.greetingTitle}>
+                  {greeting}, {profile?.name?.split(' ')[0] ?? 'Utilisateur'}
+                </Text>
+                <Text style={styles.greetingCompany}>{profile?.company ?? 'Mon entreprise'}</Text>
+              </View>
             </View>
-            <View style={styles.greetingText}>
-              <Text style={styles.greetingTitle}>Bonjour, Kevin</Text>
-              <Text style={styles.greetingSubtitle}>Bienvenue sur AgriNova Faso</Text>
-              <Text style={styles.greetingDesc}>Toutes les opérations sont sous contrôle.</Text>
-            </View>
-          </View>
-          <View style={styles.weatherWidget}>
-            <Ionicons name="sunny" size={20} color="#F59E0B" />
-            <Text style={styles.weatherTemp}>28°C</Text>
-            <Text style={styles.weatherCondition}>Ensoleillé</Text>
-            <Text style={styles.weatherLocation}>Komsliga, Burkina Faso</Text>
-          </View>
-        </View>
 
-        {/* ─── KPI Cards Row 1 ──────────────────────────────────────── */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={styles.kpiRow}>
-          {kpiCards.map((kpi, index) => (
-            <View key={index} style={styles.kpiCard}>
-              <Text style={styles.kpiLabel}>{kpi.label}</Text>
-              <Text style={styles.kpiValue}>{kpi.value}</Text>
-              <Text style={styles.kpiUnit}>{kpi.unit}</Text>
-              <View style={styles.kpiChangeRow}>
-                <Ionicons name="trending-up" size={12} color="#10B981" />
-                <Text style={styles.kpiChange}>{kpi.change}</Text>
+            {/* Industry badge OR weather widget */}
+            {config?.showWeather ? (
+              <WeatherWidget />
+            ) : (
+              <View style={styles.industryBadge}>
+                <Ionicons
+                  name={(config?.industryIcon ?? 'business-outline') as keyof typeof Ionicons.glyphMap}
+                  size={14}
+                  color={Colors.primaryLight}
+                />
+                <Text style={styles.industryLabel} numberOfLines={1}>
+                  {config?.industryLabel ?? 'Entreprise'}
+                </Text>
               </View>
-              <View style={styles.kpiChart}>
-                <SparklineChart color={kpi.color} />
-              </View>
-            </View>
-          ))}
-        </ScrollView>
-
-        {/* ─── KPI Cards Row 2 (Mini) ───────────────────────────────── */}
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={styles.kpiRow}>
-          {miniKpis.map((kpi, index) => (
-            <View key={index} style={styles.miniKpiCard}>
-              <View style={styles.miniKpiHeader}>
-                <View style={[styles.miniKpiIcon, { backgroundColor: `${kpi.iconColor}15` }]}>
-                  <Ionicons name={kpi.icon} size={14} color={kpi.iconColor} />
-                </View>
-                <Text style={styles.miniKpiLabel} numberOfLines={2}>{kpi.label}</Text>
-              </View>
-              <View style={styles.miniKpiValueRow}>
-                <Text style={styles.miniKpiValue}>{kpi.value}</Text>
-                {kpi.extra ? <Text style={styles.miniKpiExtra}>{kpi.extra}</Text> : null}
-              </View>
-              <Text style={[styles.miniKpiSubtitle, kpi.hasLink && styles.linkText]}>
-                {kpi.subtitle}{kpi.hasLink ? ' >' : ''}
-              </Text>
-            </View>
-          ))}
-        </ScrollView>
-
-        {/* ─── AURA Intelligence ────────────────────────────────────── */}
-        <View style={styles.auraCard}>
-          <View style={styles.auraCardHeader}>
-            <View style={styles.auraCardTitle}>
-              <Ionicons name="sparkles" size={18} color="#10B981" />
-              <Text style={styles.auraCardTitleText}>AURA Intelligence</Text>
-            </View>
-            <View style={styles.auraBadge}>
-              <Text style={styles.auraBadgeText}>Recommandation</Text>
-            </View>
+            )}
           </View>
-          <View style={styles.auraCardBody}>
-            <Text style={styles.auraCardMessage}>
-              Les parcelles Nord présentent une baisse d&apos;humidité de 18%.
-              Une irrigation est recommandée dans les prochaines 24h.
-            </Text>
-            <Pressable onPress={handleViewDetails}>
-              <Text style={styles.linkText}>Voir détails {'>'}</Text>
-            </Pressable>
+
+          {/* Status bar */}
+          <View style={styles.statusBar}>
+            <View style={styles.statusDot} />
+            <Text style={styles.statusText}>Tous les systèmes sont opérationnels</Text>
           </View>
         </View>
 
-        {/* ─── Charts Section ───────────────────────────────────────── */}
-        <View style={styles.chartsRow}>
-          {/* Donut Chart */}
-          <View style={[styles.chartCard, { flex: 1 }]}>
-            <Text style={styles.chartTitle}>Production par culture <Text style={styles.chartTitleLight}>(tonnes)</Text></Text>
-            <View style={styles.donutSection}>
-              <DonutChart />
-              <View style={styles.legendColumn}>
-                {donutData.map((item, i) => (
-                  <View key={i} style={styles.legendItem}>
-                    <View style={[styles.legendDot, { backgroundColor: item.color }]} />
-                    <Text style={styles.legendLabel}>{item.label}</Text>
-                    <Text style={styles.legendValue}>{item.value} ({item.pct})</Text>
-                  </View>
-                ))}
-              </View>
+        {/* ─── KPI Cards ──────────────────────────────────────── */}
+        {config?.kpis && config.kpis.length > 0 && (
+          <View style={styles.section}>
+            <View style={styles.sectionHeader}>
+              <Text style={styles.sectionTitle}>Indicateurs clés</Text>
+              <Pressable onPress={() => router.push('/(tabs)/reports')}>
+                <Text style={styles.seeAllText}>Voir tout</Text>
+              </Pressable>
             </View>
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              style={{ flexGrow: 0 }}
+              contentContainerStyle={styles.kpiScrollContent}
+            >
+              {config.kpis.map((kpi) => (
+                <KPICard key={kpi.id} kpi={kpi} />
+              ))}
+            </ScrollView>
           </View>
+        )}
 
-          {/* Revenue Chart */}
-          <View style={[styles.chartCard, { flex: 1 }]}>
-            <View style={styles.revenueHeader}>
-              <Text style={styles.chartTitle}>Revenus vs Dépenses</Text>
-              <View style={styles.dropdownPill}>
-                <Text style={styles.dropdownText}>Cette année</Text>
-                <Ionicons name="chevron-down" size={12} color={Colors.textSecondary} />
-              </View>
-            </View>
-            <View style={styles.chartLegendRow}>
-              <View style={styles.chartLegendItem}>
-                <View style={[styles.chartLegendLine, { backgroundColor: '#10B981' }]} />
-                <Text style={styles.chartLegendLabel}>Revenus</Text>
-              </View>
-              <View style={styles.chartLegendItem}>
-                <View style={[styles.chartLegendLine, { backgroundColor: '#EF4444' }]} />
-                <Text style={styles.chartLegendLabel}>Dépenses</Text>
-              </View>
-            </View>
-            <RevenueChart />
-          </View>
-        </View>
-
-        {/* ─── Tasks & Events ───────────────────────────────────────── */}
-        <View style={styles.chartsRow}>
-          {/* Tasks */}
-          <View style={[styles.chartCard, { flex: 1 }]}>
-            <Text style={styles.chartTitle}>Tâches prioritaires</Text>
-            <View style={styles.tasksList}>
-              {tasks.map((task, i) => (
-                <View key={i} style={styles.taskItem}>
-                  <View style={styles.taskCheckbox}>
-                    <Ionicons name="checkbox-outline" size={18} color={Colors.textMuted} />
-                  </View>
-                  <Text style={styles.taskText} numberOfLines={1}>{task.title}</Text>
-                  <View style={[styles.taskBadge, { backgroundColor: `${task.badgeColor}18`, borderColor: `${task.badgeColor}40` }]}>
-                    <Text style={[styles.taskBadgeText, { color: task.badgeColor }]}>{task.badge}</Text>
-                  </View>
-                </View>
+        {/* ─── Quick Actions ──────────────────────────────────── */}
+        {config?.quickActions && config.quickActions.length > 0 && (
+          <View style={styles.section}>
+            <Text style={styles.sectionTitle}>Actions rapides</Text>
+            <View style={styles.quickActionsGrid}>
+              {config.quickActions.map((action) => (
+                <QuickActionCard
+                  key={action.id}
+                  action={action}
+                  onPress={() => handleQuickAction(action.route)}
+                />
               ))}
             </View>
           </View>
+        )}
 
-          {/* Next Event */}
-          <View style={[styles.chartCard, { flex: 1 }]}>
-            <View style={styles.eventHeader}>
-              <Ionicons name="calendar-outline" size={16} color={Colors.textSecondary} />
-              <Text style={styles.chartTitle}>Prochain événement</Text>
-            </View>
-            <View style={styles.eventCard}>
-              <View style={styles.eventDateBlock}>
-                <Text style={styles.eventDateDay}>15</Text>
-                <Text style={styles.eventDateMonth}>MAI</Text>
-              </View>
-              <View style={styles.eventDetails}>
-                <Text style={styles.eventTitle}>Récolte Maïs – Parcelle 12</Text>
-                <Text style={styles.eventTime}>07:00 - 17:00</Text>
-                <Text style={styles.eventInfo}>Récolte prévue sur 12 ha</Text>
-                <Text style={styles.eventInfo}>Équipe: 18 personnes</Text>
+        {/* ─── AURA Intelligence Insights ─────────────────────── */}
+        {config?.insights && config.insights.length > 0 && (
+          <View style={styles.section}>
+            <View style={styles.sectionHeader}>
+              <View style={styles.sectionTitleRow}>
+                <Ionicons name="sparkles" size={16} color={Colors.success} />
+                <Text style={styles.sectionTitle}>AURA Intelligence</Text>
               </View>
             </View>
-            <Pressable onPress={handleViewCalendar}>
-              <Text style={styles.linkText}>Voir calendrier {'>'}</Text>
-            </Pressable>
+            <View style={styles.insightsContainer}>
+              {config.insights.map((insight) => (
+                <InsightCard key={insight.id} insight={insight} />
+              ))}
+            </View>
           </View>
-        </View>
+        )}
 
-        {/* ─── Stocks Section ───────────────────────────────────────── */}
-        <View style={styles.stocksCard}>
-          <View style={styles.stocksHeader}>
-            <View style={styles.stocksTitle}>
-              <Ionicons name="lock-closed" size={14} color={Colors.textSecondary} />
-              <Text style={styles.chartTitle}>Stocks critiques</Text>
+        {/* ─── Active Agents ──────────────────────────────────── */}
+        {config?.activeAgents && config.activeAgents.length > 0 && (
+          <View style={styles.section}>
+            <View style={styles.sectionHeader}>
+              <View style={styles.sectionTitleRow}>
+                <Ionicons name="hardware-chip-outline" size={16} color={Colors.primaryLight} />
+                <Text style={styles.sectionTitle}>Agents IA actifs</Text>
+              </View>
+              <Pressable onPress={() => router.push('/(tabs)/agents')}>
+                <Text style={styles.seeAllText}>Voir tous</Text>
+              </Pressable>
             </View>
-            <Pressable onPress={handleViewStocks}>
-              <Text style={styles.linkText}>Voir tout {'>'}</Text>
-            </Pressable>
+            <View style={styles.agentsContainer}>
+              {config.activeAgents.map((agent) => (
+                <AgentRow key={agent.id} agent={agent} />
+              ))}
+            </View>
           </View>
-          {/* Stock item 1 */}
-          <View style={styles.stockItem}>
-            <View style={styles.stockItemLeft}>
-              <Ionicons name="cube-outline" size={16} color={Colors.textMuted} />
-              <View>
-                <Text style={styles.stockName}>Engrais NPK 20-10-10</Text>
-                <Text style={styles.stockMinimum}>Stock minimum: 200 kg</Text>
+        )}
+
+        {/* ─── Goals Progress ─────────────────────────────────── */}
+        {profile?.businessProfile?.goals && profile.businessProfile.goals.length > 0 && (
+          <View style={styles.section}>
+            <View style={styles.sectionHeader}>
+              <View style={styles.sectionTitleRow}>
+                <Ionicons name="flag-outline" size={16} color={Colors.warning} />
+                <Text style={styles.sectionTitle}>Vos objectifs</Text>
               </View>
             </View>
-            <Text style={styles.stockValueCritical}>120 kg</Text>
-          </View>
-          <View style={styles.stockBar}>
-            <View style={[styles.stockBarFill, { width: '60%', backgroundColor: '#EF4444' }]} />
-          </View>
-          {/* Stock item 2 */}
-          <View style={[styles.stockItem, { marginTop: 12 }]}>
-            <View style={styles.stockItemLeft}>
-              <Ionicons name="cube-outline" size={16} color={Colors.textMuted} />
-              <View>
-                <Text style={styles.stockName}>Semences de Maïs</Text>
-                <Text style={styles.stockMinimum}>Stock minimum: 100 kg</Text>
-              </View>
+            <View style={styles.goalsContainer}>
+              {profile.businessProfile.goals.slice(0, 3).map((goal, index) => (
+                <GoalRow key={`goal-${index}`} goal={goal} index={index} />
+              ))}
             </View>
-            <Text style={styles.stockValueCritical}>35 kg</Text>
           </View>
-          <View style={styles.stockBar}>
-            <View style={[styles.stockBarFill, { width: '35%', backgroundColor: '#EF4444' }]} />
+        )}
+
+        {/* ─── Ask AURA CTA ───────────────────────────────────── */}
+        <Pressable
+          style={({ pressed }) => [styles.askAuraCard, pressed && styles.askAuraCardPressed]}
+          onPress={handleAskAura}
+        >
+          <View style={styles.askAuraLeft}>
+            <View style={styles.askAuraIcon}>
+              <Ionicons name="chatbubble-ellipses-outline" size={20} color={Colors.primaryLight} />
+            </View>
+            <View style={styles.askAuraText}>
+              <Text style={styles.askAuraTitle}>Demander à AURA</Text>
+              <Text style={styles.askAuraSubtitle}>Posez vos questions, obtenez des analyses</Text>
+            </View>
           </View>
-        </View>
+          <Ionicons name="chevron-forward" size={18} color={Colors.textMuted} />
+        </Pressable>
       </ScrollView>
+    </View>
+  );
+}
+
+// ─── Sub-Components ──────────────────────────────────────────────────────────
+
+function KPICard({ kpi }: { kpi: DashboardKPI }) {
+  const changeColor = kpi.changeDirection === 'up'
+    ? Colors.success
+    : kpi.changeDirection === 'down'
+      ? Colors.error
+      : Colors.textSecondary;
+
+  const changeIcon = kpi.changeDirection === 'up'
+    ? 'trending-up'
+    : kpi.changeDirection === 'down'
+      ? 'trending-down'
+      : 'remove-outline';
+
+  return (
+    <View style={styles.kpiCard}>
+      <View style={styles.kpiHeader}>
+        <View style={[styles.kpiIconCircle, { backgroundColor: `${kpi.color}15` }]}>
+          <Ionicons name={kpi.icon as keyof typeof Ionicons.glyphMap} size={16} color={kpi.color} />
+        </View>
+      </View>
+      <Text style={styles.kpiValue} selectable>
+        {kpi.value}
+        {kpi.unit ? <Text style={styles.kpiUnit}> {kpi.unit}</Text> : null}
+      </Text>
+      <Text style={styles.kpiLabel} numberOfLines={1}>{kpi.label}</Text>
+      <View style={styles.kpiChangeRow}>
+        <Ionicons name={changeIcon as keyof typeof Ionicons.glyphMap} size={12} color={changeColor} />
+        <Text style={[styles.kpiChangeText, { color: changeColor }]}>{kpi.change}</Text>
+      </View>
+    </View>
+  );
+}
+
+function QuickActionCard({ action, onPress }: { action: QuickAction; onPress: () => void }) {
+  return (
+    <Pressable
+      style={({ pressed }) => [styles.quickActionCard, pressed && styles.quickActionPressed]}
+      onPress={onPress}
+    >
+      <View style={[styles.quickActionIcon, { backgroundColor: `${action.color}12` }]}>
+        <Ionicons name={action.icon as keyof typeof Ionicons.glyphMap} size={20} color={action.color} />
+      </View>
+      <Text style={styles.quickActionLabel} numberOfLines={2}>{action.label}</Text>
+    </Pressable>
+  );
+}
+
+function InsightCard({ insight }: { insight: AuraInsight }) {
+  const borderColor = insight.type === 'alert'
+    ? 'rgba(239, 68, 68, 0.3)'
+    : insight.type === 'recommendation'
+      ? 'rgba(16, 185, 129, 0.3)'
+      : 'rgba(167, 139, 250, 0.3)';
+
+  const accentColor = insight.type === 'alert'
+    ? Colors.error
+    : insight.type === 'recommendation'
+      ? Colors.success
+      : Colors.primaryLight;
+
+  return (
+    <View style={[styles.insightCard, { borderLeftColor: borderColor, borderColor }]}>
+      <View style={styles.insightHeader}>
+        <Ionicons name={insight.icon as keyof typeof Ionicons.glyphMap} size={16} color={accentColor} />
+        <Text style={[styles.insightTitle, { color: accentColor }]}>{insight.title}</Text>
+      </View>
+      <Text style={styles.insightMessage}>{insight.message}</Text>
+    </View>
+  );
+}
+
+function AgentRow({ agent }: { agent: ActiveAgent }) {
+  const statusColor = agent.status === 'active'
+    ? Colors.success
+    : agent.status === 'processing'
+      ? Colors.warning
+      : Colors.textMuted;
+
+  const statusLabel = agent.status === 'active'
+    ? 'Actif'
+    : agent.status === 'processing'
+      ? 'Traitement'
+      : 'En veille';
+
+  return (
+    <View style={styles.agentRow}>
+      <View style={styles.agentIconCircle}>
+        <Ionicons name={agent.icon as keyof typeof Ionicons.glyphMap} size={16} color={Colors.primaryLight} />
+      </View>
+      <View style={styles.agentInfo}>
+        <Text style={styles.agentName} numberOfLines={1}>{agent.name}</Text>
+        <Text style={styles.agentAction} numberOfLines={1}>{agent.lastAction}</Text>
+      </View>
+      <View style={styles.agentStatusBadge}>
+        <View style={[styles.agentStatusDot, { backgroundColor: statusColor }]} />
+        <Text style={[styles.agentStatusText, { color: statusColor }]}>{statusLabel}</Text>
+      </View>
+    </View>
+  );
+}
+
+function GoalRow({ goal, index }: { goal: string; index: number }) {
+  // Simulated progress for display
+  const progressValues = [72, 45, 28];
+  const progress = progressValues[index] ?? 50;
+  const progressColor = progress >= 60 ? Colors.success : progress >= 40 ? Colors.warning : Colors.primaryLight;
+
+  return (
+    <View style={styles.goalRow}>
+      <View style={styles.goalInfo}>
+        <Text style={styles.goalText} numberOfLines={1}>{goal}</Text>
+        <View style={styles.goalProgressBar}>
+          <View style={[styles.goalProgressFill, { width: `${progress}%`, backgroundColor: progressColor }]} />
+        </View>
+      </View>
+      <Text style={[styles.goalPercent, { color: progressColor }]}>{progress}%</Text>
+    </View>
+  );
+}
+
+function WeatherWidget() {
+  return (
+    <View style={styles.weatherWidget}>
+      <Ionicons name="sunny" size={18} color="#F59E0B" />
+      <Text style={styles.weatherTemp}>28°C</Text>
+      <Text style={styles.weatherCondition}>Ensoleillé</Text>
     </View>
   );
 }
@@ -425,8 +426,49 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    paddingHorizontal: 14,
-    gap: 16,
+    paddingHorizontal: 16,
+    gap: 20,
+  },
+
+  // Loading / Error
+  loadingContainer: {
+    flex: 1,
+    backgroundColor: Colors.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: Spacing.lg,
+  },
+  loadingText: {
+    ...Typography.body,
+    color: Colors.textSecondary,
+  },
+  errorContainer: {
+    flex: 1,
+    backgroundColor: Colors.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: Spacing.lg,
+    paddingHorizontal: Spacing['3xl'],
+  },
+  errorTitle: {
+    ...Typography.title2,
+    color: Colors.textPrimary,
+  },
+  errorMessage: {
+    ...Typography.body,
+    color: Colors.textSecondary,
+    textAlign: 'center',
+  },
+  retryButton: {
+    backgroundColor: Colors.primary,
+    paddingHorizontal: Spacing['2xl'],
+    paddingVertical: Spacing.md,
+    borderRadius: BorderRadius.lg,
+    borderCurve: 'continuous',
+  },
+  retryText: {
+    ...Typography.bodyMedium,
+    color: Colors.white,
   },
 
   // Top Bar
@@ -434,11 +476,10 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    marginBottom: 4,
   },
   menuButton: {
-    width: 40,
-    height: 40,
+    width: 44,
+    height: 44,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -447,19 +488,19 @@ const styles = StyleSheet.create({
     height: 44,
   },
   notifButton: {
-    width: 40,
-    height: 40,
+    width: 44,
+    height: 44,
     alignItems: 'center',
     justifyContent: 'center',
   },
   notifBadge: {
     position: 'absolute',
-    top: 4,
-    right: 4,
+    top: 6,
+    right: 6,
     width: 16,
     height: 16,
     borderRadius: 8,
-    backgroundColor: '#EF4444',
+    backgroundColor: Colors.error,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -467,30 +508,42 @@ const styles = StyleSheet.create({
     fontSize: 9,
     fontFamily: 'Inter_700Bold',
     color: '#fff',
+    fontVariant: ['tabular-nums'],
   },
 
   // Greeting
+  greetingSection: {
+    gap: Spacing.md,
+  },
   greetingRow: {
     flexDirection: 'row',
-    alignItems: 'flex-start',
+    alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 8,
+    gap: Spacing.md,
   },
   greetingLeft: {
     flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: 12,
+    alignItems: 'center',
+    gap: Spacing.md,
     flex: 1,
   },
   avatarCircle: {
-    width: 52,
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: Colors.surface,
-    borderWidth: 2,
-    borderColor: Colors.border,
+    width: 48,
+    height: 48,
+    borderRadius: 24,
+    backgroundColor: Colors.primary,
     alignItems: 'center',
     justifyContent: 'center',
+    overflow: 'hidden',
+  },
+  avatarImage: {
+    width: 48,
+    height: 48,
+  },
+  avatarInitial: {
+    fontSize: 20,
+    fontFamily: 'Inter_700Bold',
+    color: Colors.white,
   },
   greetingText: {
     flex: 1,
@@ -501,477 +554,357 @@ const styles = StyleSheet.create({
     fontFamily: 'Inter_700Bold',
     color: Colors.textPrimary,
   },
-  greetingSubtitle: {
+  greetingCompany: {
     fontSize: 13,
     fontFamily: 'Inter_500Medium',
-    color: '#10B981',
+    color: Colors.textSecondary,
   },
-  greetingDesc: {
+  industryBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: BorderRadius.full,
+    borderCurve: 'continuous',
+    paddingHorizontal: Spacing.md,
+    paddingVertical: Spacing.sm,
+    maxWidth: 140,
+  },
+  industryLabel: {
+    fontSize: 11,
+    fontFamily: 'Inter_500Medium',
+    color: Colors.textSecondary,
+  },
+  statusBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.sm,
+    backgroundColor: Colors.successBg,
+    borderRadius: BorderRadius.md,
+    borderCurve: 'continuous',
+    paddingHorizontal: Spacing.md,
+    paddingVertical: Spacing.sm,
+  },
+  statusDot: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
+    backgroundColor: Colors.success,
+  },
+  statusText: {
     fontSize: 12,
     fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-    marginTop: 2,
+    color: Colors.success,
   },
+
+  // Weather
   weatherWidget: {
     backgroundColor: Colors.surface,
     borderWidth: 1,
     borderColor: Colors.border,
-    borderRadius: 12,
+    borderRadius: BorderRadius.lg,
     borderCurve: 'continuous',
-    padding: 10,
+    paddingHorizontal: Spacing.md,
+    paddingVertical: Spacing.sm,
     alignItems: 'center',
     gap: 2,
-    minWidth: 100,
   },
   weatherTemp: {
-    fontSize: 16,
+    fontSize: 14,
     fontFamily: 'Inter_700Bold',
     color: Colors.textPrimary,
+    fontVariant: ['tabular-nums'],
   },
   weatherCondition: {
-    fontSize: 10,
+    fontSize: 9,
     fontFamily: 'Inter_400Regular',
     color: Colors.textSecondary,
   },
-  weatherLocation: {
-    fontSize: 9,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textMuted,
+
+  // Sections
+  section: {
+    gap: Spacing.md,
+  },
+  sectionHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
+  sectionTitle: {
+    fontSize: 14,
+    fontFamily: 'Inter_600SemiBold',
+    color: Colors.textPrimary,
+  },
+  sectionTitleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.sm,
+  },
+  seeAllText: {
+    fontSize: 12,
+    fontFamily: 'Inter_500Medium',
+    color: Colors.primaryLight,
   },
 
-  // KPI Row
-  kpiRow: {
+  // KPI Cards
+  kpiScrollContent: {
     gap: 10,
-    paddingHorizontal: 2,
+    paddingRight: 4,
   },
   kpiCard: {
     backgroundColor: Colors.surface,
     borderWidth: 1,
     borderColor: Colors.border,
-    borderRadius: 14,
+    borderRadius: BorderRadius.xl,
     borderCurve: 'continuous',
     padding: 14,
-    width: 160,
-    gap: 4,
+    width: 155,
+    gap: 6,
+  },
+  kpiHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  kpiIconCircle: {
+    width: 30,
+    height: 30,
+    borderRadius: 15,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  kpiValue: {
+    fontSize: 22,
+    fontFamily: 'Inter_700Bold',
+    color: Colors.textPrimary,
+    fontVariant: ['tabular-nums'],
+  },
+  kpiUnit: {
+    fontSize: 12,
+    fontFamily: 'Inter_400Regular',
+    color: Colors.textSecondary,
   },
   kpiLabel: {
     fontSize: 11,
     fontFamily: 'Inter_400Regular',
     color: Colors.textSecondary,
   },
-  kpiValue: {
-    fontSize: 26,
-    fontFamily: 'Inter_700Bold',
-    color: Colors.textPrimary,
-  },
-  kpiUnit: {
-    fontSize: 12,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-    marginTop: -2,
-  },
   kpiChangeRow: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
-    marginTop: 4,
   },
-  kpiChange: {
-    fontSize: 10,
-    fontFamily: 'Inter_400Regular',
-    color: '#10B981',
-  },
-  kpiChart: {
-    marginTop: 8,
+  kpiChangeText: {
+    fontSize: 11,
+    fontFamily: 'Inter_500Medium',
+    fontVariant: ['tabular-nums'],
   },
 
-  // Mini KPI
-  miniKpiCard: {
+  // Quick Actions
+  quickActionsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
+  quickActionCard: {
+    flexBasis: '47%',
+    flexGrow: 1,
     backgroundColor: Colors.surface,
     borderWidth: 1,
     borderColor: Colors.border,
-    borderRadius: 14,
+    borderRadius: BorderRadius.xl,
     borderCurve: 'continuous',
-    padding: 12,
-    width: 150,
-    gap: 6,
-  },
-  miniKpiHeader: {
-    flexDirection: 'row',
+    padding: Spacing.lg,
+    gap: Spacing.md,
     alignItems: 'center',
-    gap: 6,
   },
-  miniKpiIcon: {
-    width: 24,
-    height: 24,
-    borderRadius: 12,
+  quickActionPressed: {
+    opacity: 0.8,
+    transform: [{ scale: 0.97 }],
+  },
+  quickActionIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  miniKpiLabel: {
-    fontSize: 10,
+  quickActionLabel: {
+    fontSize: 12,
     fontFamily: 'Inter_500Medium',
-    color: Colors.textSecondary,
-    flex: 1,
-  },
-  miniKpiValueRow: {
-    flexDirection: 'row',
-    alignItems: 'baseline',
-    gap: 4,
-  },
-  miniKpiValue: {
-    fontSize: 22,
-    fontFamily: 'Inter_700Bold',
     color: Colors.textPrimary,
-  },
-  miniKpiExtra: {
-    fontSize: 14,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-  },
-  miniKpiSubtitle: {
-    fontSize: 11,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
+    textAlign: 'center',
   },
 
-  // AURA Intelligence
-  auraCard: {
-    backgroundColor: Colors.surface,
-    borderWidth: 1,
-    borderColor: 'rgba(16, 185, 129, 0.2)',
-    borderRadius: 16,
-    borderCurve: 'continuous',
-    overflow: 'hidden',
-  },
-  auraCardHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    padding: 14,
-    paddingBottom: 0,
-  },
-  auraCardTitle: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  auraCardTitleText: {
-    fontSize: 14,
-    fontFamily: 'Inter_600SemiBold',
-    color: '#10B981',
-  },
-  auraBadge: {
-    borderWidth: 1,
-    borderColor: 'rgba(167, 139, 250, 0.4)',
-    borderRadius: 12,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-  },
-  auraBadgeText: {
-    fontSize: 10,
-    fontFamily: 'Inter_500Medium',
-    color: '#A78BFA',
-  },
-  auraCardBody: {
-    padding: 14,
+  // Insights
+  insightsContainer: {
     gap: 10,
   },
-  auraCardMessage: {
+  insightCard: {
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderLeftWidth: 3,
+    borderRadius: BorderRadius.lg,
+    borderCurve: 'continuous',
+    padding: Spacing.lg,
+    gap: Spacing.sm,
+  },
+  insightHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.sm,
+  },
+  insightTitle: {
+    fontSize: 13,
+    fontFamily: 'Inter_600SemiBold',
+  },
+  insightMessage: {
     fontSize: 13,
     fontFamily: 'Inter_400Regular',
     color: Colors.textPrimary,
     lineHeight: 20,
   },
 
-  // Link text
-  linkText: {
-    fontSize: 12,
-    fontFamily: 'Inter_500Medium',
-    color: '#10B981',
-  },
-
-  // Charts
-  chartsRow: {
-    flexDirection: 'row',
-    gap: 10,
-  },
-  chartCard: {
+  // Agents
+  agentsContainer: {
     backgroundColor: Colors.surface,
     borderWidth: 1,
     borderColor: Colors.border,
-    borderRadius: 14,
+    borderRadius: BorderRadius.xl,
     borderCurve: 'continuous',
-    padding: 12,
-    gap: 10,
+    overflow: 'hidden',
   },
-  chartTitle: {
-    fontSize: 12,
+  agentRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.md,
+    padding: Spacing.lg,
+    borderBottomWidth: 1,
+    borderBottomColor: Colors.border,
+  },
+  agentIconCircle: {
+    width: 34,
+    height: 34,
+    borderRadius: 17,
+    backgroundColor: Colors.accentGlow,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  agentInfo: {
+    flex: 1,
+    gap: 2,
+  },
+  agentName: {
+    fontSize: 13,
     fontFamily: 'Inter_600SemiBold',
     color: Colors.textPrimary,
   },
-  chartTitleLight: {
+  agentAction: {
+    fontSize: 11,
     fontFamily: 'Inter_400Regular',
     color: Colors.textSecondary,
   },
-  donutSection: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  legendColumn: {
-    flex: 1,
-    gap: 4,
-  },
-  legendItem: {
+  agentStatusBadge: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
   },
-  legendDot: {
+  agentStatusDot: {
     width: 6,
     height: 6,
     borderRadius: 3,
   },
-  legendLabel: {
-    fontSize: 9,
-    fontFamily: 'Inter_500Medium',
-    color: Colors.textPrimary,
-  },
-  legendValue: {
-    fontSize: 9,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-    marginLeft: 'auto',
-  },
-
-  // Revenue
-  revenueHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-  },
-  dropdownPill: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-    backgroundColor: Colors.surfaceElevated,
-    borderRadius: 8,
-    paddingHorizontal: 8,
-    paddingVertical: 4,
-  },
-  dropdownText: {
-    fontSize: 9,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-  },
-  chartLegendRow: {
-    flexDirection: 'row',
-    gap: 12,
-  },
-  chartLegendItem: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 4,
-  },
-  chartLegendLine: {
-    width: 12,
-    height: 2,
-    borderRadius: 1,
-  },
-  chartLegendLabel: {
-    fontSize: 9,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-  },
-
-  // Tasks
-  tasksList: {
-    gap: 8,
-  },
-  taskItem: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  taskCheckbox: {
-    width: 20,
-    height: 20,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  taskText: {
-    flex: 1,
-    fontSize: 11,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textPrimary,
-  },
-  taskBadge: {
-    borderWidth: 1,
-    borderRadius: 8,
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-  },
-  taskBadgeText: {
-    fontSize: 9,
+  agentStatusText: {
+    fontSize: 10,
     fontFamily: 'Inter_500Medium',
   },
 
-  // Events
-  eventHeader: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-  },
-  eventCard: {
-    flexDirection: 'row',
-    gap: 10,
-    backgroundColor: Colors.surfaceElevated,
-    borderRadius: 10,
-    borderCurve: 'continuous',
-    padding: 10,
-  },
-  eventDateBlock: {
-    backgroundColor: 'rgba(124, 58, 237, 0.12)',
-    borderRadius: 8,
-    borderCurve: 'continuous',
-    paddingVertical: 6,
-    paddingHorizontal: 10,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  eventDateDay: {
-    fontSize: 20,
-    fontFamily: 'Inter_700Bold',
-    color: Colors.textPrimary,
-  },
-  eventDateMonth: {
-    fontSize: 9,
-    fontFamily: 'Inter_600SemiBold',
-    color: Colors.primaryLight,
-    textTransform: 'uppercase',
-  },
-  eventDetails: {
-    flex: 1,
-    gap: 2,
-  },
-  eventTitle: {
-    fontSize: 11,
-    fontFamily: 'Inter_600SemiBold',
-    color: Colors.textPrimary,
-  },
-  eventTime: {
-    fontSize: 10,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textSecondary,
-  },
-  eventInfo: {
-    fontSize: 10,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textMuted,
-  },
-
-  // Stocks
-  stocksCard: {
+  // Goals
+  goalsContainer: {
     backgroundColor: Colors.surface,
     borderWidth: 1,
     borderColor: Colors.border,
-    borderRadius: 14,
+    borderRadius: BorderRadius.xl,
     borderCurve: 'continuous',
-    padding: 14,
-    gap: 8,
+    padding: Spacing.lg,
+    gap: Spacing.lg,
   },
-  stocksHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-  },
-  stocksTitle: {
+  goalRow: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap: Spacing.md,
+  },
+  goalInfo: {
+    flex: 1,
     gap: 6,
   },
-  stockItem: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-  },
-  stockItemLeft: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: 8,
-    flex: 1,
-  },
-  stockName: {
-    fontSize: 12,
+  goalText: {
+    fontSize: 13,
     fontFamily: 'Inter_500Medium',
     color: Colors.textPrimary,
   },
-  stockMinimum: {
-    fontSize: 10,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textMuted,
-  },
-  stockValueCritical: {
-    fontSize: 13,
-    fontFamily: 'Inter_600SemiBold',
-    color: '#EF4444',
-  },
-  stockBar: {
+  goalProgressBar: {
     height: 4,
-    backgroundColor: 'rgba(239, 68, 68, 0.15)',
     borderRadius: 2,
+    backgroundColor: Colors.border,
     overflow: 'hidden',
   },
-  stockBarFill: {
+  goalProgressFill: {
     height: '100%',
     borderRadius: 2,
   },
-});
+  goalPercent: {
+    fontSize: 13,
+    fontFamily: 'Inter_700Bold',
+    fontVariant: ['tabular-nums'],
+    minWidth: 36,
+    textAlign: 'right',
+  },
 
-const donutStyles = StyleSheet.create({
-  container: {
-    width: 100,
-    height: 100,
+  // Ask AURA CTA
+  askAuraCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderColor: 'rgba(124, 58, 237, 0.25)',
+    borderRadius: BorderRadius.xl,
+    borderCurve: 'continuous',
+    padding: Spacing.lg,
+  },
+  askAuraCardPressed: {
+    opacity: 0.85,
+    transform: [{ scale: 0.98 }],
+  },
+  askAuraLeft: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: Spacing.md,
+    flex: 1,
+  },
+  askAuraIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: Colors.accentGlow,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  centerLabel: {
-    position: 'absolute',
-    alignItems: 'center',
+  askAuraText: {
+    flex: 1,
+    gap: 2,
   },
-  centerValue: {
+  askAuraTitle: {
     fontSize: 14,
-    fontFamily: 'Inter_700Bold',
+    fontFamily: 'Inter_600SemiBold',
     color: Colors.textPrimary,
   },
-  centerUnit: {
-    fontSize: 8,
+  askAuraSubtitle: {
+    fontSize: 11,
     fontFamily: 'Inter_400Regular',
     color: Colors.textSecondary,
-  },
-});
-
-const chartStyles = StyleSheet.create({
-  lineChartContainer: {
-    flexDirection: 'row',
-    gap: 4,
-  },
-  yAxis: {
-    justifyContent: 'space-between',
-    paddingVertical: 2,
-  },
-  chartArea: {
-    flex: 1,
-  },
-  xAxis: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    marginTop: 4,
-  },
-  axisLabel: {
-    fontSize: 8,
-    fontFamily: 'Inter_400Regular',
-    color: Colors.textMuted,
   },
 });

@@ -1,16 +1,10 @@
 import { create } from 'zustand';
 import { generateText } from '@fastshot/ai';
 import { supabase } from '@/lib/supabase';
+import { useDashboardStore } from './dashboardStore';
+import type { BusinessProfile } from './types';
 
-export interface BusinessProfile {
-  domain: string;
-  company_size: string;
-  challenges: string[];
-  goals: string[];
-  recommended_agents: string[];
-  recommended_kpis: string[];
-  conversation_summary: string;
-}
+export type { BusinessProfile } from './types';
 
 export interface OnboardingMessage {
   id: string;
@@ -167,11 +161,16 @@ export const useOnboardingStore = create<OnboardingState>()((set, get) => ({
     if (!state.businessProfile) return;
 
     try {
+      // Generate dashboard config from the business profile
+      const dashboardConfig = await useDashboardStore.getState().generateAndSaveConfig(userId, state.businessProfile);
+
+      // Save onboarding data and dashboard config together
       const { error } = await supabase
         .from('profiles')
         .update({
           onboarding_complete: true,
           business_profile: state.businessProfile,
+          dashboard_config: dashboardConfig,
         })
         .eq('id', userId);
 
