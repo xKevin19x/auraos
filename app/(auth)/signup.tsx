@@ -35,8 +35,8 @@ export default function SignupScreen() {
     clearError();
     try {
       await signup(name, email, password, company);
-      // After first signup, redirect to onboarding interview
-      router.replace('/onboarding-interview');
+      // Redirect to email verification screen
+      router.replace({ pathname: '/(auth)/verify-email', params: { email: email.trim() } });
     } catch {
       // Error is set in the auth store and displayed in the UI
     }

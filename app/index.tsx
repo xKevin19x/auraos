@@ -153,10 +153,16 @@ export default function SplashScreen() {
 
     const navigate = async () => {
       if (isAuthenticated) {
-        // Check if the user has completed the onboarding interview
         try {
           const { data: { session } } = await supabase.auth.getSession();
           if (session?.user) {
+            // Check if email is verified first
+            if (!session.user.email_confirmed_at) {
+              router.replace({ pathname: '/(auth)/verify-email', params: { email: session.user.email ?? '' } });
+              return;
+            }
+
+            // Check if the user has completed the onboarding interview
             const { data: profile } = await supabase
               .from('profiles')
               .select('onboarding_complete')

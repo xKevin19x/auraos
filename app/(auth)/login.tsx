@@ -31,9 +31,15 @@ export default function LoginScreen() {
     clearError();
     try {
       await login(email, password);
-      // Check if user has completed onboarding interview
       const { data: { session } } = await supabase.auth.getSession();
       if (session?.user) {
+        // Check if email is verified
+        if (!session.user.email_confirmed_at) {
+          router.replace({ pathname: '/(auth)/verify-email', params: { email: email.trim() } });
+          return;
+        }
+
+        // Check if user has completed onboarding interview
         const { data: profile } = await supabase
           .from('profiles')
           .select('onboarding_complete')

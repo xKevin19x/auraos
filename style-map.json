@@ -1,306 +1,7 @@
 {
   "version": 1,
-  "generatedAt": 1782503187190,
+  "generatedAt": 1782503486537,
   "entries": {
-    "SignupScreen@app/(auth)/signup.tsx:48": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 48
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.flex",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 142,
-          "properties": {
-            "flex": {
-              "line": 143,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:49": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 49
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.flex",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 142,
-          "properties": {
-            "flex": {
-              "line": 143,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:59": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 59
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.backButton",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 150,
-          "properties": {
-            "width": {
-              "line": 151,
-              "col": 11,
-              "endCol": 13,
-              "raw": "44"
-            },
-            "height": {
-              "line": 152,
-              "col": 12,
-              "endCol": 14,
-              "raw": "44"
-            },
-            "borderRadius": {
-              "line": 153,
-              "col": 18,
-              "endCol": 20,
-              "raw": "22"
-            },
-            "borderWidth": {
-              "line": 155,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            },
-            "alignItems": {
-              "line": 157,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 158,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:65": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 65
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.header",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 160,
-          "properties": {
-            "alignItems": {
-              "line": 161,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:66": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 66
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.headerLogo",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 164,
-          "properties": {
-            "width": {
-              "line": 165,
-              "col": 11,
-              "endCol": 13,
-              "raw": "80"
-            },
-            "height": {
-              "line": 166,
-              "col": 12,
-              "endCol": 14,
-              "raw": "80"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:71": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 71
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.title",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 169,
-          "properties": {}
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:72": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 72
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.subtitle",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 173,
-          "properties": {}
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:78": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 78
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.form",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 177,
-          "properties": {}
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:80": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 80
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorBanner",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 180,
-          "properties": {
-            "flexDirection": {
-              "line": 181,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 182,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:82": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 82
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorText",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 188,
-          "properties": {
-            "flex": {
-              "line": 191,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:128": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 128
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.loginRow",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 193,
-          "properties": {
-            "flexDirection": {
-              "line": 194,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "justifyContent": {
-              "line": 195,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:129": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 129
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.loginText",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 199,
-          "properties": {}
-        }
-      ]
-    },
-    "SignupScreen@app/(auth)/signup.tsx:132": {
-      "element": {
-        "file": "app/(auth)/signup.tsx",
-        "line": 132
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.loginLink",
-          "file": "app/(auth)/signup.tsx",
-          "defLine": 203,
-          "properties": {}
-        }
-      ]
-    },
     "ReportsScreen@app/(tabs)/reports.tsx:82": {
       "element": {
         "file": "app/(tabs)/reports.tsx",
@@ -4666,571 +4367,6 @@
               "raw": "17"
             }
           }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:61": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 61
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.flex",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 155,
-          "properties": {
-            "flex": {
-              "line": 156,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:62": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 62
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.flex",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 155,
-          "properties": {
-            "flex": {
-              "line": 156,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:71": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 71
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.header",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 163,
-          "properties": {
-            "alignItems": {
-              "line": 164,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:72": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 72
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.headerLogo",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 167,
-          "properties": {
-            "width": {
-              "line": 168,
-              "col": 11,
-              "endCol": 14,
-              "raw": "100"
-            },
-            "height": {
-              "line": 169,
-              "col": 12,
-              "endCol": 15,
-              "raw": "100"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:77": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 77
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.title",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 172,
-          "properties": {
-            "textAlign": {
-              "line": 175,
-              "col": 15,
-              "endCol": 23,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:78": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 78
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.subtitle",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 177,
-          "properties": {
-            "textAlign": {
-              "line": 180,
-              "col": 15,
-              "endCol": 23,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:84": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 84
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.form",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 182,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:86": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 86
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorBanner",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 185,
-          "properties": {
-            "flexDirection": {
-              "line": 186,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 187,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:88": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 88
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 193,
-          "properties": {
-            "flex": {
-              "line": 196,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:109": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 109
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.forgotButton",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 198,
-          "properties": {
-            "alignSelf": {
-              "line": 199,
-              "col": 15,
-              "endCol": 25,
-              "raw": "'flex-end'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:110": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 110
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.forgotText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 201,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:123": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 123
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.dividerContainer",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 205,
-          "properties": {
-            "flexDirection": {
-              "line": 206,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 207,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:124": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 124
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.divider",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 210,
-          "properties": {
-            "flex": {
-              "line": 211,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "height": {
-              "line": 212,
-              "col": 12,
-              "endCol": 13,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:125": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 125
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.dividerText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 215,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:126": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 126
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.divider",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 210,
-          "properties": {
-            "flex": {
-              "line": 211,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "height": {
-              "line": 212,
-              "col": 12,
-              "endCol": 13,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:129": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 129
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.socialButtons",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 219,
-          "properties": {
-            "flexDirection": {
-              "line": 220,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:130": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 130
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.socialButton",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 223,
-          "properties": {
-            "flex": {
-              "line": 224,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "flexDirection": {
-              "line": 225,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 226,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 227,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            },
-            "height": {
-              "line": 229,
-              "col": 12,
-              "endCol": 14,
-              "raw": "48"
-            },
-            "borderCurve": {
-              "line": 231,
-              "col": 17,
-              "endCol": 29,
-              "raw": "'continuous'"
-            },
-            "borderWidth": {
-              "line": 233,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:132": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 132
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.socialText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 236,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:134": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 134
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.socialButton",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 223,
-          "properties": {
-            "flex": {
-              "line": 224,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "flexDirection": {
-              "line": 225,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 226,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 227,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            },
-            "height": {
-              "line": 229,
-              "col": 12,
-              "endCol": 14,
-              "raw": "48"
-            },
-            "borderCurve": {
-              "line": 231,
-              "col": 17,
-              "endCol": 29,
-              "raw": "'continuous'"
-            },
-            "borderWidth": {
-              "line": 233,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:136": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 136
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.socialText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 236,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:141": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 141
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.signupRow",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 240,
-          "properties": {
-            "flexDirection": {
-              "line": 241,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "justifyContent": {
-              "line": 242,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:142": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 142
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.signupText",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 245,
-          "properties": {}
-        }
-      ]
-    },
-    "LoginScreen@app/(auth)/login.tsx:145": {
-      "element": {
-        "file": "app/(auth)/login.tsx",
-        "line": 145
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.signupLink",
-          "file": "app/(auth)/login.tsx",
-          "defLine": 249,
-          "properties": {}
         }
       ]
     },
@@ -10570,6 +9706,1589 @@
               "raw": "'Inter_500Medium'"
             }
           }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:48": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 48
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 142,
+          "properties": {
+            "flex": {
+              "line": 143,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:49": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 49
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 142,
+          "properties": {
+            "flex": {
+              "line": 143,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:59": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 59
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.backButton",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 150,
+          "properties": {
+            "width": {
+              "line": 151,
+              "col": 11,
+              "endCol": 13,
+              "raw": "44"
+            },
+            "height": {
+              "line": 152,
+              "col": 12,
+              "endCol": 14,
+              "raw": "44"
+            },
+            "borderRadius": {
+              "line": 153,
+              "col": 18,
+              "endCol": 20,
+              "raw": "22"
+            },
+            "borderWidth": {
+              "line": 155,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 157,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 158,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:65": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 65
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 160,
+          "properties": {
+            "alignItems": {
+              "line": 161,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:66": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 66
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerLogo",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 164,
+          "properties": {
+            "width": {
+              "line": 165,
+              "col": 11,
+              "endCol": 13,
+              "raw": "80"
+            },
+            "height": {
+              "line": 166,
+              "col": 12,
+              "endCol": 14,
+              "raw": "80"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:71": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 71
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.title",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 169,
+          "properties": {}
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:72": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 72
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitle",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 173,
+          "properties": {}
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:78": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 78
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.form",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 177,
+          "properties": {}
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:80": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 80
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorBanner",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 180,
+          "properties": {
+            "flexDirection": {
+              "line": 181,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 182,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:82": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 82
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorText",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 188,
+          "properties": {
+            "flex": {
+              "line": 191,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:128": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 128
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loginRow",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 193,
+          "properties": {
+            "flexDirection": {
+              "line": 194,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 195,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:129": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 129
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loginText",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 199,
+          "properties": {}
+        }
+      ]
+    },
+    "SignupScreen@app/(auth)/signup.tsx:132": {
+      "element": {
+        "file": "app/(auth)/signup.tsx",
+        "line": 132
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loginLink",
+          "file": "app/(auth)/signup.tsx",
+          "defLine": 203,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:67": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 67
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 161,
+          "properties": {
+            "flex": {
+              "line": 162,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:68": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 68
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 161,
+          "properties": {
+            "flex": {
+              "line": 162,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:77": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 77
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 169,
+          "properties": {
+            "alignItems": {
+              "line": 170,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:78": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 78
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerLogo",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 173,
+          "properties": {
+            "width": {
+              "line": 174,
+              "col": 11,
+              "endCol": 14,
+              "raw": "100"
+            },
+            "height": {
+              "line": 175,
+              "col": 12,
+              "endCol": 15,
+              "raw": "100"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:83": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 83
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.title",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 178,
+          "properties": {
+            "textAlign": {
+              "line": 181,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:84": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 84
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitle",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 183,
+          "properties": {
+            "textAlign": {
+              "line": 186,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:90": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 90
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.form",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 188,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:92": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 92
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorBanner",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 191,
+          "properties": {
+            "flexDirection": {
+              "line": 192,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 193,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:94": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 94
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 199,
+          "properties": {
+            "flex": {
+              "line": 202,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:115": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 115
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.forgotButton",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 204,
+          "properties": {
+            "alignSelf": {
+              "line": 205,
+              "col": 15,
+              "endCol": 25,
+              "raw": "'flex-end'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:116": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 116
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.forgotText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 207,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:129": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 129
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.dividerContainer",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 211,
+          "properties": {
+            "flexDirection": {
+              "line": 212,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 213,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:130": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 130
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.divider",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 216,
+          "properties": {
+            "flex": {
+              "line": 217,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "height": {
+              "line": 218,
+              "col": 12,
+              "endCol": 13,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:131": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 131
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.dividerText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 221,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:132": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 132
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.divider",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 216,
+          "properties": {
+            "flex": {
+              "line": 217,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "height": {
+              "line": 218,
+              "col": 12,
+              "endCol": 13,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:135": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 135
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.socialButtons",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 225,
+          "properties": {
+            "flexDirection": {
+              "line": 226,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:136": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 136
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.socialButton",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 229,
+          "properties": {
+            "flex": {
+              "line": 230,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "flexDirection": {
+              "line": 231,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 232,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 233,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "height": {
+              "line": 235,
+              "col": 12,
+              "endCol": 14,
+              "raw": "48"
+            },
+            "borderCurve": {
+              "line": 237,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 239,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:138": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 138
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.socialText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 242,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:140": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 140
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.socialButton",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 229,
+          "properties": {
+            "flex": {
+              "line": 230,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "flexDirection": {
+              "line": 231,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 232,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 233,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "height": {
+              "line": 235,
+              "col": 12,
+              "endCol": 14,
+              "raw": "48"
+            },
+            "borderCurve": {
+              "line": 237,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 239,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:142": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 142
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.socialText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 242,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:147": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 147
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.signupRow",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 246,
+          "properties": {
+            "flexDirection": {
+              "line": 247,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 248,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:148": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 148
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.signupText",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 251,
+          "properties": {}
+        }
+      ]
+    },
+    "LoginScreen@app/(auth)/login.tsx:151": {
+      "element": {
+        "file": "app/(auth)/login.tsx",
+        "line": 151
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.signupLink",
+          "file": "app/(auth)/login.tsx",
+          "defLine": 255,
+          "properties": {}
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:178": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 178
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 285,
+          "properties": {
+            "flex": {
+              "line": 286,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 288,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 289,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:180": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 180
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.glowOrb",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 292,
+          "properties": {
+            "position": {
+              "line": 293,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "width": {
+              "line": 294,
+              "col": 11,
+              "endCol": 14,
+              "raw": "300"
+            },
+            "height": {
+              "line": 295,
+              "col": 12,
+              "endCol": 15,
+              "raw": "300"
+            },
+            "top": {
+              "line": 296,
+              "col": 9,
+              "endCol": 14,
+              "raw": "'15%'"
+            },
+            "borderRadius": {
+              "line": 297,
+              "col": 18,
+              "endCol": 21,
+              "raw": "150"
+            },
+            "opacity": {
+              "line": 299,
+              "col": 13,
+              "endCol": 17,
+              "raw": "0.04"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:183": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 183
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.content",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 301,
+          "properties": {
+            "flex": {
+              "line": 302,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 303,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 304,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "width": {
+              "line": 306,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'100%'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:185": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 185
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.iconContainer",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 310,
+          "properties": {}
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:194": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 194
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.iconOuterRing",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 313,
+          "properties": {
+            "width": {
+              "line": 314,
+              "col": 11,
+              "endCol": 14,
+              "raw": "100"
+            },
+            "height": {
+              "line": 315,
+              "col": 12,
+              "endCol": 15,
+              "raw": "100"
+            },
+            "borderRadius": {
+              "line": 316,
+              "col": 18,
+              "endCol": 20,
+              "raw": "50"
+            },
+            "backgroundColor": {
+              "line": 317,
+              "col": 21,
+              "endCol": 47,
+              "raw": "'rgba(124, 58, 237, 0.08)'"
+            },
+            "borderWidth": {
+              "line": 318,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 319,
+              "col": 17,
+              "endCol": 42,
+              "raw": "'rgba(124, 58, 237, 0.2)'"
+            },
+            "alignItems": {
+              "line": 320,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 321,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:195": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 195
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.iconInnerRing",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 323,
+          "properties": {
+            "width": {
+              "line": 324,
+              "col": 11,
+              "endCol": 13,
+              "raw": "72"
+            },
+            "height": {
+              "line": 325,
+              "col": 12,
+              "endCol": 14,
+              "raw": "72"
+            },
+            "borderRadius": {
+              "line": 326,
+              "col": 18,
+              "endCol": 20,
+              "raw": "36"
+            },
+            "backgroundColor": {
+              "line": 327,
+              "col": 21,
+              "endCol": 47,
+              "raw": "'rgba(124, 58, 237, 0.12)'"
+            },
+            "borderWidth": {
+              "line": 328,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 329,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(167, 139, 250, 0.3)'"
+            },
+            "alignItems": {
+              "line": 330,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 331,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:202": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 202
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.textContainer",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 335,
+          "properties": {
+            "alignItems": {
+              "line": 336,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:203": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 203
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.title",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 339,
+          "properties": {
+            "textAlign": {
+              "line": 342,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:204": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 204
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.message",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 344,
+          "properties": {
+            "textAlign": {
+              "line": 347,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:207": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 207
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.emailText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 349,
+          "properties": {
+            "textAlign": {
+              "line": 352,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:208": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 208
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.submessage",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 354,
+          "properties": {
+            "textAlign": {
+              "line": 357,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            },
+            "lineHeight": {
+              "line": 359,
+              "col": 16,
+              "endCol": 18,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:215": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 215
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorBanner",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 363,
+          "properties": {
+            "flexDirection": {
+              "line": 364,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 365,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderCurve": {
+              "line": 370,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "width": {
+              "line": 371,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'100%'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:217": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 217
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 373,
+          "properties": {
+            "flex": {
+              "line": 376,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:222": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 222
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.successBanner",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 378,
+          "properties": {
+            "flexDirection": {
+              "line": 379,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 380,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderCurve": {
+              "line": 385,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "width": {
+              "line": 386,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'100%'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:224": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 224
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.successText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 388,
+          "properties": {
+            "flex": {
+              "line": 391,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:229": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 229
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.actionsContainer",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 395,
+          "properties": {
+            "width": {
+              "line": 396,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'100%'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:230": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 230
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:240": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 240
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.spinnerWrap",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 437,
+          "properties": {
+            "width": {
+              "line": 438,
+              "col": 11,
+              "endCol": 13,
+              "raw": "18"
+            },
+            "height": {
+              "line": 439,
+              "col": 12,
+              "endCol": 14,
+              "raw": "18"
+            },
+            "alignItems": {
+              "line": 440,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 441,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:246": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 246
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.primaryButtonText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 409,
+          "properties": {
+            "fontSize": {
+              "line": 412,
+              "col": 14,
+              "endCol": 16,
+              "raw": "16"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:251": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 251
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:261": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 261
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.secondaryButtonText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 426,
+          "properties": {}
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:271": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 271
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.footer",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 445,
+          "properties": {
+            "alignItems": {
+              "line": 446,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:272": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 272
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.footerHint",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 450,
+          "properties": {
+            "textAlign": {
+              "line": 453,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:275": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 275
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.backLink",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 455,
+          "properties": {
+            "flexDirection": {
+              "line": 456,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 457,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "VerifyEmailScreen@app/(auth)/verify-email.tsx:277": {
+      "element": {
+        "file": "app/(auth)/verify-email.tsx",
+        "line": 277
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.backLinkText",
+          "file": "app/(auth)/verify-email.tsx",
+          "defLine": 461,
+          "properties": {}
         }
       ]
     }
