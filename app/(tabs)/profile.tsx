@@ -43,9 +43,14 @@ export default function ProfileScreen() {
   const router = useRouter();
   const { user, logout } = useAuthStore();
 
-  const handleLogout = useCallback(() => {
-    logout();
-    router.replace('/(auth)/login');
+  const handleLogout = useCallback(async () => {
+    try {
+      await logout();
+      router.replace('/(auth)/login');
+    } catch {
+      // Force navigation even if signOut network call fails
+      router.replace('/(auth)/login');
+    }
   }, [logout, router]);
 
   const handleEditProfile = useCallback(() => {

@@ -29,12 +29,15 @@ export default function SignupScreen() {
 
   const handleSignup = useCallback(async () => {
     if (!name.trim() || !email.trim() || !password.trim() || !company.trim()) return;
+    if (password.trim().length < 6) {
+      return;
+    }
     clearError();
     try {
       await signup(name, email, password, company);
       router.replace('/(tabs)/dashboard');
     } catch {
-      // Error handled by store
+      // Error is set in the auth store and displayed in the UI
     }
   }, [name, email, password, company, signup, clearError, router]);
 

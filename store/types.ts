@@ -8,6 +8,7 @@ export interface User {
   email: string;
   company: string;
   avatarUrl?: string;
+  subscriptionStatus?: string;
 }
 
 export interface Agent {

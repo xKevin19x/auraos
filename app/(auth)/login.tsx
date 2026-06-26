@@ -32,7 +32,7 @@ export default function LoginScreen() {
       await login(email, password);
       router.replace('/(tabs)/dashboard');
     } catch {
-      // Error handled by store
+      // Error is set in the auth store and displayed in the UI
     }
   }, [email, password, login, clearError, router]);
 

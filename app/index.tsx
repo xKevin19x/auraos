@@ -10,7 +10,7 @@ import { Colors, Spacing } from '@/lib/theme';
 
 const auraLogo = require('@/assets/aura-logo.png');
 
-const SPLASH_DURATION = 15000;
+const MIN_SPLASH_DURATION = 3000;
 
 const STATUS_MESSAGES = [
   'Initialisation...',
@@ -30,9 +30,10 @@ const FEATURES = [
 export default function SplashScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
+  const { isAuthenticated, isInitialized, initialize } = useAuthStore();
   const onboardingComplete = useAppStore((s) => s.onboardingComplete);
   const [statusIndex, setStatusIndex] = useState(0);
+  const [minTimeElapsed, setMinTimeElapsed] = useState(false);
 
   // Animation values
   const logoOpacity = useRef(new Animated.Value(0)).current;
@@ -131,22 +132,32 @@ export default function SplashScreen() {
       setStatusIndex((prev) => (prev + 1) % STATUS_MESSAGES.length);
     }, 2800);
 
-    // Navigate after splash duration
+    // Initialize Supabase auth session check
+    initialize();
+
+    // Minimum splash duration for branding
     const timeout = setTimeout(() => {
-      if (isAuthenticated) {
-        router.replace('/(tabs)/dashboard');
-      } else if (onboardingComplete) {
-        router.replace('/(auth)/login');
-      } else {
-        router.replace('/onboarding');
-      }
-    }, SPLASH_DURATION);
+      setMinTimeElapsed(true);
+    }, MIN_SPLASH_DURATION);
 
     return () => {
       clearTimeout(timeout);
       clearInterval(statusInterval);
     };
-  }, [isAuthenticated, onboardingComplete, router, logoOpacity, logoScale, subtitleOpacity, loaderOpacity, statusOpacity, featuresOpacity, footerOpacity, glowPulse, spinnerRotation]);
+  }, [initialize, logoOpacity, logoScale, subtitleOpacity, loaderOpacity, statusOpacity, featuresOpacity, footerOpacity, glowPulse, spinnerRotation]);
+
+  // Navigate once auth is initialized AND minimum time has elapsed
+  useEffect(() => {
+    if (!isInitialized || !minTimeElapsed) return;
+
+    if (isAuthenticated) {
+      router.replace('/(tabs)/dashboard');
+    } else if (onboardingComplete) {
+      router.replace('/(auth)/login');
+    } else {
+      router.replace('/onboarding');
+    }
+  }, [isInitialized, minTimeElapsed, isAuthenticated, onboardingComplete, router]);
 
   const spin = spinnerRotation.interpolate({
     inputRange: [0, 1],
