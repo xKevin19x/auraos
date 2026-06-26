@@ -14,6 +14,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { useAuthStore } from '@/store/authStore';
+import { supabase } from '@/lib/supabase';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
 
 const auraLogo = require('@/assets/aura-logo.png');
@@ -30,7 +31,23 @@ export default function LoginScreen() {
     clearError();
     try {
       await login(email, password);
-      router.replace('/(tabs)/dashboard');
+      // Check if user has completed onboarding interview
+      const { data: { session } } = await supabase.auth.getSession();
+      if (session?.user) {
+        const { data: profile } = await supabase
+          .from('profiles')
+          .select('onboarding_complete')
+          .eq('id', session.user.id)
+          .single();
+
+        if (profile?.onboarding_complete) {
+          router.replace('/(tabs)/dashboard');
+        } else {
+          router.replace('/onboarding-interview');
+        }
+      } else {
+        router.replace('/(tabs)/dashboard');
+      }
     } catch {
       // Error is set in the auth store and displayed in the UI
     }

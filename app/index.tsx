@@ -6,6 +6,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAuthStore } from '@/store/authStore';
 import { useAppStore } from '@/store/useAppStore';
+import { supabase } from '@/lib/supabase';
 import { Colors, Spacing } from '@/lib/theme';
 
 const auraLogo = require('@/assets/aura-logo.png');
@@ -150,13 +151,38 @@ export default function SplashScreen() {
   useEffect(() => {
     if (!isInitialized || !minTimeElapsed) return;
 
-    if (isAuthenticated) {
-      router.replace('/(tabs)/dashboard');
-    } else if (onboardingComplete) {
-      router.replace('/(auth)/login');
-    } else {
-      router.replace('/onboarding');
-    }
+    const navigate = async () => {
+      if (isAuthenticated) {
+        // Check if the user has completed the onboarding interview
+        try {
+          const { data: { session } } = await supabase.auth.getSession();
+          if (session?.user) {
+            const { data: profile } = await supabase
+              .from('profiles')
+              .select('onboarding_complete')
+              .eq('id', session.user.id)
+              .single();
+
+            if (profile?.onboarding_complete) {
+              router.replace('/(tabs)/dashboard');
+            } else {
+              router.replace('/onboarding-interview');
+            }
+          } else {
+            router.replace('/(auth)/login');
+          }
+        } catch {
+          // Fallback: go to dashboard if we can't check
+          router.replace('/(tabs)/dashboard');
+        }
+      } else if (onboardingComplete) {
+        router.replace('/(auth)/login');
+      } else {
+        router.replace('/onboarding');
+      }
+    };
+
+    navigate();
   }, [isInitialized, minTimeElapsed, isAuthenticated, onboardingComplete, router]);
 
   const spin = spinnerRotation.interpolate({

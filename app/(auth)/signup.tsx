@@ -35,7 +35,8 @@ export default function SignupScreen() {
     clearError();
     try {
       await signup(name, email, password, company);
-      router.replace('/(tabs)/dashboard');
+      // After first signup, redirect to onboarding interview
+      router.replace('/onboarding-interview');
     } catch {
       // Error is set in the auth store and displayed in the UI
     }
