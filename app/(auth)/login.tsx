@@ -7,6 +7,7 @@ import {
   Pressable,
   StyleSheet,
 } from 'react-native';
+import { Image } from 'expo-image';
 import { useRouter, Link } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -14,6 +15,8 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { useAuthStore } from '@/store/authStore';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
+
+const auraLogo = require('@/assets/aura-logo.png');
 
 export default function LoginScreen() {
   const router = useRouter();
@@ -49,9 +52,11 @@ export default function LoginScreen() {
       >
         {/* Header */}
         <View style={styles.header}>
-          <View style={styles.logoCircle}>
-            <Ionicons name="sparkles" size={28} color={Colors.primaryLight} />
-          </View>
+          <Image
+            source={auraLogo}
+            style={styles.headerLogo}
+            contentFit="contain"
+          />
           <Text style={styles.title}>Bienvenue sur AURA OS</Text>
           <Text style={styles.subtitle}>
             Connectez-vous pour accéder à votre espace
@@ -142,16 +147,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: Spacing.md,
   },
-  logoCircle: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    backgroundColor: Colors.accentGlow,
-    borderWidth: 1.5,
-    borderColor: Colors.primary,
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginBottom: Spacing.md,
+  headerLogo: {
+    width: 100,
+    height: 100,
+    marginBottom: Spacing.sm,
   },
   title: {
     ...Typography.title,

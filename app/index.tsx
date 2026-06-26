@@ -1,10 +1,12 @@
 import { useEffect, useRef } from 'react';
 import { View, Text, StyleSheet, Animated } from 'react-native';
+import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
-import { Ionicons } from '@expo/vector-icons';
 import { useAuthStore } from '@/store/authStore';
 import { useAppStore } from '@/store/useAppStore';
 import { Colors, Typography, Spacing } from '@/lib/theme';
+
+const auraLogo = require('@/assets/aura-logo.png');
 
 export default function SplashScreen() {
   const router = useRouter();
@@ -17,7 +19,6 @@ export default function SplashScreen() {
   const glowOpacity = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
-    // Animate logo in
     Animated.sequence([
       Animated.parallel([
         Animated.timing(logoOpacity, {
@@ -46,7 +47,6 @@ export default function SplashScreen() {
       ]),
     ]).start();
 
-    // Navigate after animation
     const timeout = setTimeout(() => {
       if (isAuthenticated) {
         router.replace('/(tabs)/dashboard');
@@ -75,14 +75,15 @@ export default function SplashScreen() {
           },
         ]}
       >
-        <View style={styles.logoCircle}>
-          <Ionicons name="sparkles" size={44} color={Colors.primaryLight} />
-        </View>
+        <Image
+          source={auraLogo}
+          style={styles.logoImage}
+          contentFit="contain"
+        />
       </Animated.View>
 
-      {/* Title */}
+      {/* Tagline */}
       <Animated.View style={[styles.textContainer, { opacity: textOpacity }]}>
-        <Text style={styles.title}>AURA OS</Text>
         <Text style={styles.tagline}>Le cerveau numérique des PME</Text>
       </Animated.View>
     </View>
@@ -92,42 +93,32 @@ export default function SplashScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: Colors.background,
+    backgroundColor: '#ffffff',
     alignItems: 'center',
     justifyContent: 'center',
   },
   glow: {
     position: 'absolute',
-    width: 300,
-    height: 300,
-    borderRadius: 150,
-    backgroundColor: Colors.primary,
-    opacity: 0.08,
+    width: 320,
+    height: 320,
+    borderRadius: 160,
+    backgroundColor: '#7C3AED',
+    opacity: 0.04,
   },
   logoContainer: {
-    marginBottom: Spacing['3xl'],
+    marginBottom: Spacing.xl,
   },
-  logoCircle: {
-    width: 96,
-    height: 96,
-    borderRadius: 48,
-    backgroundColor: Colors.accentGlow,
-    borderWidth: 2,
-    borderColor: Colors.primary,
-    alignItems: 'center',
-    justifyContent: 'center',
+  logoImage: {
+    width: 220,
+    height: 220,
   },
   textContainer: {
     alignItems: 'center',
     gap: Spacing.sm,
   },
-  title: {
-    ...Typography.largeTitle,
-    color: Colors.textPrimary,
-    letterSpacing: 3,
-  },
   tagline: {
     ...Typography.body,
     color: Colors.textSecondary,
+    fontSize: 16,
   },
 });

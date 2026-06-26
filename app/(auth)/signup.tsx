@@ -7,6 +7,7 @@ import {
   Pressable,
   StyleSheet,
 } from 'react-native';
+import { Image } from 'expo-image';
 import { useRouter, Link } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -14,6 +15,8 @@ import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { useAuthStore } from '@/store/authStore';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
+
+const auraLogo = require('@/assets/aura-logo.png');
 
 export default function SignupScreen() {
   const router = useRouter();
@@ -56,6 +59,11 @@ export default function SignupScreen() {
 
         {/* Header */}
         <View style={styles.header}>
+          <Image
+            source={auraLogo}
+            style={styles.headerLogo}
+            contentFit="contain"
+          />
           <Text style={styles.title}>Créer un compte</Text>
           <Text style={styles.subtitle}>
             Rejoignez AURA OS et transformez votre PME
@@ -146,7 +154,13 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   header: {
+    alignItems: 'center',
     gap: Spacing.sm,
+  },
+  headerLogo: {
+    width: 80,
+    height: 80,
+    marginBottom: Spacing.sm,
   },
   title: {
     ...Typography.title,

@@ -7,12 +7,15 @@ import {
   useWindowDimensions,
   type ViewToken,
 } from 'react-native';
+import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Button } from '@/components/ui/button';
 import { useAppStore } from '@/store/useAppStore';
 import { Colors, Typography, Spacing } from '@/lib/theme';
+
+const auraLogo = require('@/assets/aura-logo.png');
 
 interface OnboardingSlide {
   id: string;
@@ -79,13 +82,21 @@ export default function OnboardingScreen() {
   }, [router, setOnboardingComplete]);
 
   const renderSlide = useCallback(
-    ({ item }: { item: OnboardingSlide }) => (
+    ({ item, index }: { item: OnboardingSlide; index: number }) => (
       <View style={[styles.slide, { width }]}>
         <View style={styles.iconContainer}>
           <View style={styles.iconGlow} />
-          <View style={styles.iconCircle}>
-            <Ionicons name={item.icon} size={48} color={Colors.primaryLight} />
-          </View>
+          {index === 0 ? (
+            <Image
+              source={auraLogo}
+              style={styles.brandLogo}
+              contentFit="contain"
+            />
+          ) : (
+            <View style={styles.iconCircle}>
+              <Ionicons name={item.icon} size={48} color={Colors.primaryLight} />
+            </View>
+          )}
         </View>
         <Text style={styles.slideTitle}>{item.title}</Text>
         <Text style={styles.slideDescription}>{item.description}</Text>
@@ -179,6 +190,10 @@ const styles = StyleSheet.create({
     borderColor: Colors.primary,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  brandLogo: {
+    width: 150,
+    height: 150,
   },
   slideTitle: {
     ...Typography.title,
