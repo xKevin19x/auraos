@@ -15,7 +15,52 @@ interface AuthState {
   signup: (name: string, email: string, password: string, company: string) => Promise<void>;
   logout: () => Promise<void>;
   clearError: () => void;
-  fetchProfile: (userId: string) => Promise<void>;
+}
+
+/**
+ * Fetches the user profile from Supabase and updates the store.
+ * Private helper — not exposed on the store interface.
+ */
+async function fetchProfile(
+  userId: string,
+  set: (partial: Partial<AuthState>) => void,
+  getSession: () => Session | null
+): Promise<void> {
+  try {
+    const { data, error } = await supabase
+      .from('profiles')
+      .select('id, name, email, company, avatar_url, subscription_status')
+      .eq('id', userId)
+      .single();
+
+    if (error) {
+      // If profile doesn't exist yet (race condition), use session data
+      const session = getSession();
+      if (session?.user) {
+        set({
+          user: {
+            id: session.user.id,
+            name: session.user.user_metadata?.name ?? '',
+            email: session.user.email ?? '',
+            company: session.user.user_metadata?.company ?? '',
+          },
+        });
+      }
+      return;
+    }
+
+    set({
+      user: {
+        id: data.id,
+        name: data.name,
+        email: data.email,
+        company: data.company,
+        avatarUrl: data.avatar_url ?? undefined,
+      },
+    });
+  } catch {
+    // Silent fail — user data will be populated on next fetch
+  }
 }
 
 export const useAuthStore = create<AuthState>()((set, get) => ({
@@ -38,7 +83,7 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
 
       if (session?.user) {
         set({ session, isAuthenticated: true });
-        await get().fetchProfile(session.user.id);
+        await fetchProfile(session.user.id, set, () => get().session);
       }
 
       set({ isLoading: false, isInitialized: true });
@@ -47,7 +92,7 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
       supabase.auth.onAuthStateChange(async (event, newSession) => {
         if (event === 'SIGNED_IN' && newSession?.user) {
           set({ session: newSession, isAuthenticated: true });
-          await get().fetchProfile(newSession.user.id);
+          await fetchProfile(newSession.user.id, set, () => get().session);
         } else if (event === 'SIGNED_OUT') {
           set({ isAuthenticated: false, user: null, session: null });
         } else if (event === 'TOKEN_REFRESHED' && newSession) {
@@ -56,44 +101,6 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
       });
     } catch {
       set({ isAuthenticated: false, user: null, session: null, isLoading: false, isInitialized: true });
-    }
-  },
-
-  fetchProfile: async (userId: string) => {
-    try {
-      const { data, error } = await supabase
-        .from('profiles')
-        .select('id, name, email, company, avatar_url, subscription_status')
-        .eq('id', userId)
-        .single();
-
-      if (error) {
-        // If profile doesn't exist yet (race condition), use session data
-        const session = get().session;
-        if (session?.user) {
-          set({
-            user: {
-              id: session.user.id,
-              name: session.user.user_metadata?.name ?? '',
-              email: session.user.email ?? '',
-              company: session.user.user_metadata?.company ?? '',
-            },
-          });
-        }
-        return;
-      }
-
-      set({
-        user: {
-          id: data.id,
-          name: data.name,
-          email: data.email,
-          company: data.company,
-          avatarUrl: data.avatar_url ?? undefined,
-        },
-      });
-    } catch {
-      // Silent fail — user data will be populated on next fetch
     }
   },
 
@@ -113,7 +120,7 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
 
       if (data.session && data.user) {
         set({ session: data.session, isAuthenticated: true });
-        await get().fetchProfile(data.user.id);
+        await fetchProfile(data.user.id, set, () => get().session);
       }
 
       set({ isLoading: false });
@@ -149,7 +156,7 @@ export const useAuthStore = create<AuthState>()((set, get) => ({
 
       if (data.session && data.user) {
         set({ session: data.session, isAuthenticated: true });
-        await get().fetchProfile(data.user.id);
+        await fetchProfile(data.user.id, set, () => get().session);
       } else if (data.user && !data.session) {
         // Email confirmation required — still set user info locally
         set({
