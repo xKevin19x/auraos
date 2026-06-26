@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1782494807531,
+  "generatedAt": 1782495218468,
   "entries": {
     "renderEmpty@app/(tabs)/chat.tsx:44": {
       "element": {
@@ -2346,185 +2346,6 @@
         }
       ]
     },
-    "SplashScreen@app/index.tsx:64": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 64
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.container",
-          "file": "app/index.tsx",
-          "defLine": 94,
-          "properties": {
-            "flex": {
-              "line": 95,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "backgroundColor": {
-              "line": 96,
-              "col": 21,
-              "endCol": 30,
-              "raw": "'#ffffff'"
-            },
-            "alignItems": {
-              "line": 97,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 98,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SplashScreen@app/index.tsx:66": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 66
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.glow",
-          "file": "app/index.tsx",
-          "defLine": 100,
-          "properties": {
-            "position": {
-              "line": 101,
-              "col": 14,
-              "endCol": 24,
-              "raw": "'absolute'"
-            },
-            "width": {
-              "line": 102,
-              "col": 11,
-              "endCol": 14,
-              "raw": "320"
-            },
-            "height": {
-              "line": 103,
-              "col": 12,
-              "endCol": 15,
-              "raw": "320"
-            },
-            "borderRadius": {
-              "line": 104,
-              "col": 18,
-              "endCol": 21,
-              "raw": "160"
-            },
-            "backgroundColor": {
-              "line": 105,
-              "col": 21,
-              "endCol": 30,
-              "raw": "'#7C3AED'"
-            },
-            "opacity": {
-              "line": 106,
-              "col": 13,
-              "endCol": 17,
-              "raw": "0.04"
-            }
-          }
-        }
-      ]
-    },
-    "SplashScreen@app/index.tsx:69": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 69
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.logoContainer",
-          "file": "app/index.tsx",
-          "defLine": 108,
-          "properties": {}
-        }
-      ]
-    },
-    "SplashScreen@app/index.tsx:78": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 78
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.logoImage",
-          "file": "app/index.tsx",
-          "defLine": 111,
-          "properties": {
-            "width": {
-              "line": 112,
-              "col": 11,
-              "endCol": 14,
-              "raw": "220"
-            },
-            "height": {
-              "line": 113,
-              "col": 12,
-              "endCol": 15,
-              "raw": "220"
-            }
-          }
-        }
-      ]
-    },
-    "SplashScreen@app/index.tsx:86": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 86
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.textContainer",
-          "file": "app/index.tsx",
-          "defLine": 115,
-          "properties": {
-            "alignItems": {
-              "line": 116,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "SplashScreen@app/index.tsx:87": {
-      "element": {
-        "file": "app/index.tsx",
-        "line": 87
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.tagline",
-          "file": "app/index.tsx",
-          "defLine": 119,
-          "properties": {
-            "fontSize": {
-              "line": 122,
-              "col": 14,
-              "endCol": 16,
-              "raw": "16"
-            }
-          }
-        }
-      ]
-    },
     "renderSlide@app/onboarding.tsx:86": {
       "element": {
         "file": "app/onboarding.tsx",
@@ -4322,222 +4143,6 @@
         }
       ]
     },
-    "KPICard@components/dashboard/kpi-card.tsx:16": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 16
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.container",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 39,
-          "properties": {
-            "flexBasis": {
-              "line": 40,
-              "col": 15,
-              "endCol": 20,
-              "raw": "'47%'"
-            },
-            "flexGrow": {
-              "line": 41,
-              "col": 14,
-              "endCol": 15,
-              "raw": "1"
-            },
-            "borderCurve": {
-              "line": 44,
-              "col": 17,
-              "endCol": 29,
-              "raw": "'continuous'"
-            },
-            "borderWidth": {
-              "line": 46,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:17": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 17
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.header",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 50,
-          "properties": {
-            "flexDirection": {
-              "line": 51,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "justifyContent": {
-              "line": 52,
-              "col": 20,
-              "endCol": 35,
-              "raw": "'space-between'"
-            },
-            "alignItems": {
-              "line": 53,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:18": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 18
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.iconWrapper",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 55,
-          "properties": {
-            "width": {
-              "line": 56,
-              "col": 11,
-              "endCol": 13,
-              "raw": "32"
-            },
-            "height": {
-              "line": 57,
-              "col": 12,
-              "endCol": 14,
-              "raw": "32"
-            },
-            "alignItems": {
-              "line": 60,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 61,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:21": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 21
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.changeBadge",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 63,
-          "properties": {
-            "flexDirection": {
-              "line": 64,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 65,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "gap": {
-              "line": 66,
-              "col": 9,
-              "endCol": 10,
-              "raw": "2"
-            },
-            "paddingHorizontal": {
-              "line": 67,
-              "col": 23,
-              "endCol": 24,
-              "raw": "6"
-            },
-            "paddingVertical": {
-              "line": 68,
-              "col": 21,
-              "endCol": 22,
-              "raw": "2"
-            }
-          }
-        },
-        {
-          "origin": "dynamic",
-          "resolvable": false
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:27": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 27
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.changeText",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 77,
-          "properties": {
-            "fontFamily": {
-              "line": 79,
-              "col": 16,
-              "endCol": 35,
-              "raw": "'Inter_600SemiBold'"
-            }
-          }
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:32": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 32
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.value",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 82,
-          "properties": {}
-        }
-      ]
-    },
-    "KPICard@components/dashboard/kpi-card.tsx:33": {
-      "element": {
-        "file": "components/dashboard/kpi-card.tsx",
-        "line": 33
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.label",
-          "file": "components/dashboard/kpi-card.tsx",
-          "defLine": 88,
-          "properties": {}
-        }
-      ]
-    },
     "ActivityItemRow@components/dashboard/activity-item.tsx:23": {
       "element": {
         "file": "components/dashboard/activity-item.tsx",
@@ -5587,6 +5192,1188 @@
               "raw": "'Inter_500Medium'"
             }
           }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:157": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 157
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "app/index.tsx",
+          "defLine": 227,
+          "properties": {
+            "flex": {
+              "line": 228,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "backgroundColor": {
+              "line": 229,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#0A0A0F'"
+            },
+            "alignItems": {
+              "line": 230,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 231,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            },
+            "paddingTop": {
+              "line": 232,
+              "col": 16,
+              "endCol": 18,
+              "raw": "60"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:159": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 159
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.glowOrb",
+          "file": "app/index.tsx",
+          "defLine": 234,
+          "properties": {
+            "position": {
+              "line": 235,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "borderRadius": {
+              "line": 236,
+              "col": 18,
+              "endCol": 21,
+              "raw": "999"
+            }
+          }
+        },
+        {
+          "origin": "stylesheet",
+          "ref": "styles.glowOrbPrimary",
+          "file": "app/index.tsx",
+          "defLine": 238,
+          "properties": {
+            "width": {
+              "line": 239,
+              "col": 11,
+              "endCol": 14,
+              "raw": "340"
+            },
+            "height": {
+              "line": 240,
+              "col": 12,
+              "endCol": 15,
+              "raw": "340"
+            },
+            "top": {
+              "line": 241,
+              "col": 9,
+              "endCol": 14,
+              "raw": "'15%'"
+            },
+            "backgroundColor": {
+              "line": 242,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#7C3AED'"
+            },
+            "opacity": {
+              "line": 243,
+              "col": 13,
+              "endCol": 17,
+              "raw": "0.06"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:160": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 160
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.glowOrb",
+          "file": "app/index.tsx",
+          "defLine": 234,
+          "properties": {
+            "position": {
+              "line": 235,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "borderRadius": {
+              "line": 236,
+              "col": 18,
+              "endCol": 21,
+              "raw": "999"
+            }
+          }
+        },
+        {
+          "origin": "stylesheet",
+          "ref": "styles.glowOrbSecondary",
+          "file": "app/index.tsx",
+          "defLine": 245,
+          "properties": {
+            "width": {
+              "line": 246,
+              "col": 11,
+              "endCol": 14,
+              "raw": "200"
+            },
+            "height": {
+              "line": 247,
+              "col": 12,
+              "endCol": 15,
+              "raw": "200"
+            },
+            "bottom": {
+              "line": 248,
+              "col": 12,
+              "endCol": 17,
+              "raw": "'30%'"
+            },
+            "backgroundColor": {
+              "line": 249,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#3B82F6'"
+            },
+            "opacity": {
+              "line": 250,
+              "col": 13,
+              "endCol": 17,
+              "raw": "0.04"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:163": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 163
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.mainContent",
+          "file": "app/index.tsx",
+          "defLine": 252,
+          "properties": {
+            "flex": {
+              "line": 253,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 254,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 255,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:165": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 165
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.logoContainer",
+          "file": "app/index.tsx",
+          "defLine": 258,
+          "properties": {
+            "alignItems": {
+              "line": 259,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:174": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 174
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.logoImage",
+          "file": "app/index.tsx",
+          "defLine": 261,
+          "properties": {
+            "width": {
+              "line": 262,
+              "col": 11,
+              "endCol": 14,
+              "raw": "240"
+            },
+            "height": {
+              "line": 263,
+              "col": 12,
+              "endCol": 15,
+              "raw": "240"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:182": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 182
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitleContainer",
+          "file": "app/index.tsx",
+          "defLine": 265,
+          "properties": {
+            "alignItems": {
+              "line": 266,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 267,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:183": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 183
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitle",
+          "file": "app/index.tsx",
+          "defLine": 269,
+          "properties": {
+            "fontSize": {
+              "line": 270,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "letterSpacing": {
+              "line": 271,
+              "col": 19,
+              "endCol": 20,
+              "raw": "4"
+            },
+            "fontFamily": {
+              "line": 272,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "color": {
+              "line": 273,
+              "col": 11,
+              "endCol": 37,
+              "raw": "'rgba(167, 139, 250, 0.7)'"
+            },
+            "textAlign": {
+              "line": 274,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:184": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 184
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitle",
+          "file": "app/index.tsx",
+          "defLine": 269,
+          "properties": {
+            "fontSize": {
+              "line": 270,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "letterSpacing": {
+              "line": 271,
+              "col": 19,
+              "endCol": 20,
+              "raw": "4"
+            },
+            "fontFamily": {
+              "line": 272,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "color": {
+              "line": 273,
+              "col": 11,
+              "endCol": 37,
+              "raw": "'rgba(167, 139, 250, 0.7)'"
+            },
+            "textAlign": {
+              "line": 274,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:189": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 189
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loadingSection",
+          "file": "app/index.tsx",
+          "defLine": 276,
+          "properties": {
+            "alignItems": {
+              "line": 277,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:191": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 191
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.spinnerContainer",
+          "file": "app/index.tsx",
+          "defLine": 281,
+          "properties": {
+            "width": {
+              "line": 282,
+              "col": 11,
+              "endCol": 13,
+              "raw": "44"
+            },
+            "height": {
+              "line": 283,
+              "col": 12,
+              "endCol": 14,
+              "raw": "44"
+            },
+            "alignItems": {
+              "line": 284,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 285,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:192": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 192
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.spinnerRing",
+          "file": "app/index.tsx",
+          "defLine": 287,
+          "properties": {
+            "width": {
+              "line": 288,
+              "col": 11,
+              "endCol": 13,
+              "raw": "44"
+            },
+            "height": {
+              "line": 289,
+              "col": 12,
+              "endCol": 14,
+              "raw": "44"
+            },
+            "borderRadius": {
+              "line": 290,
+              "col": 18,
+              "endCol": 20,
+              "raw": "22"
+            },
+            "borderWidth": {
+              "line": 291,
+              "col": 17,
+              "endCol": 20,
+              "raw": "2.5"
+            },
+            "borderColor": {
+              "line": 292,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(124, 58, 237, 0.15)'"
+            },
+            "alignItems": {
+              "line": 293,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 294,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:193": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 193
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.spinnerArc",
+          "file": "app/index.tsx",
+          "defLine": 296,
+          "properties": {
+            "position": {
+              "line": 297,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "top": {
+              "line": 298,
+              "col": 9,
+              "endCol": 13,
+              "raw": "-2.5"
+            },
+            "left": {
+              "line": 299,
+              "col": 10,
+              "endCol": 14,
+              "raw": "-2.5"
+            },
+            "right": {
+              "line": 300,
+              "col": 11,
+              "endCol": 15,
+              "raw": "-2.5"
+            },
+            "bottom": {
+              "line": 301,
+              "col": 12,
+              "endCol": 16,
+              "raw": "-2.5"
+            },
+            "borderRadius": {
+              "line": 302,
+              "col": 18,
+              "endCol": 20,
+              "raw": "22"
+            },
+            "borderWidth": {
+              "line": 303,
+              "col": 17,
+              "endCol": 20,
+              "raw": "2.5"
+            },
+            "borderColor": {
+              "line": 304,
+              "col": 17,
+              "endCol": 30,
+              "raw": "'transparent'"
+            },
+            "borderTopColor": {
+              "line": 305,
+              "col": 20,
+              "endCol": 29,
+              "raw": "'#A78BFA'"
+            },
+            "borderRightColor": {
+              "line": 306,
+              "col": 22,
+              "endCol": 31,
+              "raw": "'#7C3AED'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:198": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 198
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusContainer",
+          "file": "app/index.tsx",
+          "defLine": 308,
+          "properties": {
+            "alignItems": {
+              "line": 309,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:199": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 199
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusTitle",
+          "file": "app/index.tsx",
+          "defLine": 312,
+          "properties": {
+            "fontSize": {
+              "line": 313,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 314,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            },
+            "letterSpacing": {
+              "line": 316,
+              "col": 19,
+              "endCol": 22,
+              "raw": "1.5"
+            },
+            "textTransform": {
+              "line": 317,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:200": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 200
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusMessage",
+          "file": "app/index.tsx",
+          "defLine": 319,
+          "properties": {
+            "fontSize": {
+              "line": 320,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 321,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            },
+            "letterSpacing": {
+              "line": 323,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:205": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 205
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.featuresRow",
+          "file": "app/index.tsx",
+          "defLine": 325,
+          "properties": {
+            "width": {
+              "line": 326,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'100%'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:206": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 206
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.featuresCard",
+          "file": "app/index.tsx",
+          "defLine": 330,
+          "properties": {
+            "flexDirection": {
+              "line": 331,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "backgroundColor": {
+              "line": 332,
+              "col": 21,
+              "endCol": 44,
+              "raw": "'rgba(17, 17, 24, 0.9)'"
+            },
+            "borderRadius": {
+              "line": 333,
+              "col": 18,
+              "endCol": 20,
+              "raw": "16"
+            },
+            "borderCurve": {
+              "line": 334,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 335,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 336,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(124, 58, 237, 0.15)'"
+            },
+            "justifyContent": {
+              "line": 339,
+              "col": 20,
+              "endCol": 34,
+              "raw": "'space-around'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:208": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 208
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.featureItem",
+          "file": "app/index.tsx",
+          "defLine": 341,
+          "properties": {
+            "alignItems": {
+              "line": 342,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "flex": {
+              "line": 344,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:209": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 209
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.featureIconCircle",
+          "file": "app/index.tsx",
+          "defLine": 346,
+          "properties": {
+            "width": {
+              "line": 347,
+              "col": 11,
+              "endCol": 13,
+              "raw": "36"
+            },
+            "height": {
+              "line": 348,
+              "col": 12,
+              "endCol": 14,
+              "raw": "36"
+            },
+            "borderRadius": {
+              "line": 349,
+              "col": 18,
+              "endCol": 20,
+              "raw": "18"
+            },
+            "backgroundColor": {
+              "line": 350,
+              "col": 21,
+              "endCol": 47,
+              "raw": "'rgba(124, 58, 237, 0.12)'"
+            },
+            "borderWidth": {
+              "line": 351,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 352,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(167, 139, 250, 0.2)'"
+            },
+            "alignItems": {
+              "line": 353,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 354,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:212": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 212
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.featureLabel",
+          "file": "app/index.tsx",
+          "defLine": 356,
+          "properties": {
+            "fontSize": {
+              "line": 357,
+              "col": 14,
+              "endCol": 16,
+              "raw": "10"
+            },
+            "fontFamily": {
+              "line": 358,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "textAlign": {
+              "line": 360,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            },
+            "textTransform": {
+              "line": 361,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 362,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            },
+            "lineHeight": {
+              "line": 363,
+              "col": 16,
+              "endCol": 18,
+              "raw": "14"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:219": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 219
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.footer",
+          "file": "app/index.tsx",
+          "defLine": 365,
+          "properties": {
+            "alignItems": {
+              "line": 366,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "SplashScreen@app/index.tsx:220": {
+      "element": {
+        "file": "app/index.tsx",
+        "line": 220
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.footerText",
+          "file": "app/index.tsx",
+          "defLine": 369,
+          "properties": {
+            "fontSize": {
+              "line": 370,
+              "col": 14,
+              "endCol": 16,
+              "raw": "10"
+            },
+            "fontFamily": {
+              "line": 371,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            },
+            "color": {
+              "line": 372,
+              "col": 11,
+              "endCol": 34,
+              "raw": "'rgba(75, 85, 99, 0.6)'"
+            },
+            "letterSpacing": {
+              "line": 373,
+              "col": 19,
+              "endCol": 20,
+              "raw": "1"
+            },
+            "textTransform": {
+              "line": 374,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            }
+          }
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:16": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 16
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 39,
+          "properties": {
+            "flexBasis": {
+              "line": 40,
+              "col": 15,
+              "endCol": 20,
+              "raw": "'47%'"
+            },
+            "flexGrow": {
+              "line": 41,
+              "col": 14,
+              "endCol": 15,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 44,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 46,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:17": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 17
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 50,
+          "properties": {
+            "flexDirection": {
+              "line": 51,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 52,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            },
+            "alignItems": {
+              "line": 53,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:18": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 18
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.iconWrapper",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 55,
+          "properties": {
+            "width": {
+              "line": 56,
+              "col": 11,
+              "endCol": 13,
+              "raw": "32"
+            },
+            "height": {
+              "line": 57,
+              "col": 12,
+              "endCol": 14,
+              "raw": "32"
+            },
+            "alignItems": {
+              "line": 60,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 61,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:21": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 21
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.changeBadge",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 63,
+          "properties": {
+            "flexDirection": {
+              "line": 64,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 65,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 66,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            },
+            "paddingHorizontal": {
+              "line": 67,
+              "col": 23,
+              "endCol": 24,
+              "raw": "6"
+            },
+            "paddingVertical": {
+              "line": 68,
+              "col": 21,
+              "endCol": 22,
+              "raw": "2"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:27": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 27
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.changeText",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 77,
+          "properties": {
+            "fontFamily": {
+              "line": 79,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:32": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 32
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.value",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 82,
+          "properties": {}
+        }
+      ]
+    },
+    "KPICard@components/dashboard/kpi-card.tsx:33": {
+      "element": {
+        "file": "components/dashboard/kpi-card.tsx",
+        "line": 33
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.label",
+          "file": "components/dashboard/kpi-card.tsx",
+          "defLine": 88,
+          "properties": {}
         }
       ]
     }
