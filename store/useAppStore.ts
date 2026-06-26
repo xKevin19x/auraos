@@ -18,9 +18,6 @@ export const useAppStore = create<AppState>()(
     {
       name: 'app-storage',
       storage: createJSONStorage(() => AsyncStorage),
-      partialize: (state) => ({
-        onboardingComplete: state.onboardingComplete,
-      }),
     }
   )
 );
