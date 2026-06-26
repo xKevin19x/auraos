@@ -72,7 +72,7 @@ interface DashboardState {
 
 // ─── Domain-specific data generators ─────────────────────────────────────────
 
-function getKPIsForDomain(domain: string, kpis: string[]): DashboardKPI[] {
+function getKpIsForDomain(domain: string, kpis: string[]): DashboardKPI[] {
   const domainLower = domain.toLowerCase();
 
   if (domainLower.includes('agri') || domainLower.includes('farm') || domainLower.includes('elevage')) {
@@ -354,7 +354,7 @@ function buildDashboardConfig(businessProfile: BusinessProfile): DashboardConfig
   const meta = getIndustryMeta(domain);
 
   return {
-    kpis: getKPIsForDomain(domain, recommended_kpis),
+    kpis: getKpIsForDomain(domain, recommended_kpis),
     quickActions: getQuickActionsForDomain(domain, challenges),
     insights: getInsightsForDomain(domain, challenges, goals),
     activeAgents: getAgentsForProfile(recommended_agents),
@@ -412,7 +412,7 @@ export const useDashboardStore = create<DashboardState>()((set, get) => ({
       // If we still have no config (no business profile), use a generic one
       if (!config) {
         config = {
-          kpis: getKPIsForDomain('generic', []),
+          kpis: getKpIsForDomain('generic', []),
           quickActions: getQuickActionsForDomain('generic', []),
           insights: [{
             id: 'insight-welcome',

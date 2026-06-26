@@ -187,7 +187,7 @@ export default function DashboardScreen() {
               contentContainerStyle={styles.kpiScrollContent}
             >
               {config.kpis.map((kpi) => (
-                <KPICard key={kpi.id} kpi={kpi} />
+                <KpiCard key={kpi.id} kpi={kpi} />
               ))}
             </ScrollView>
           </View>
@@ -286,7 +286,7 @@ export default function DashboardScreen() {
 
 // ─── Sub-Components ──────────────────────────────────────────────────────────
 
-function KPICard({ kpi }: { kpi: DashboardKPI }) {
+function KpiCard({ kpi }: { kpi: DashboardKPI }) {
   const changeColor = kpi.changeDirection === 'up'
     ? Colors.success
     : kpi.changeDirection === 'down'
