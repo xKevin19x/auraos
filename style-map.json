@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1782495778804,
+  "generatedAt": 1782496096597,
   "entries": {
     "renderEmpty@app/(tabs)/chat.tsx:44": {
       "element": {
@@ -10198,6 +10198,696 @@
               "raw": "'#EF4444'"
             }
           }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:12": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 12
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.container",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 153,
+          "properties": {
+            "backgroundColor": {
+              "line": 154,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#111118'"
+            },
+            "borderTopWidth": {
+              "line": 155,
+              "col": 20,
+              "endCol": 21,
+              "raw": "1"
+            },
+            "borderTopColor": {
+              "line": 156,
+              "col": 20,
+              "endCol": 43,
+              "raw": "'rgba(30, 30, 46, 0.8)'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:14": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 14
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.floatingButtonWrapper",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 222,
+          "properties": {
+            "position": {
+              "line": 223,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "top": {
+              "line": 224,
+              "col": 9,
+              "endCol": 12,
+              "raw": "-28"
+            },
+            "left": {
+              "line": 225,
+              "col": 10,
+              "endCol": 11,
+              "raw": "0"
+            },
+            "right": {
+              "line": 226,
+              "col": 11,
+              "endCol": 12,
+              "raw": "0"
+            },
+            "alignItems": {
+              "line": 227,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "zIndex": {
+              "line": 228,
+              "col": 12,
+              "endCol": 14,
+              "raw": "10"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:15": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 15
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.floatingButton",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 230,
+          "properties": {
+            "width": {
+              "line": 231,
+              "col": 11,
+              "endCol": 13,
+              "raw": "58"
+            },
+            "height": {
+              "line": 232,
+              "col": 12,
+              "endCol": 14,
+              "raw": "58"
+            },
+            "alignItems": {
+              "line": 233,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 234,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:19": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 19
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.floatingButtonRing",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 236,
+          "properties": {
+            "width": {
+              "line": 237,
+              "col": 11,
+              "endCol": 13,
+              "raw": "58"
+            },
+            "height": {
+              "line": 238,
+              "col": 12,
+              "endCol": 14,
+              "raw": "58"
+            },
+            "borderRadius": {
+              "line": 239,
+              "col": 18,
+              "endCol": 20,
+              "raw": "29"
+            },
+            "borderWidth": {
+              "line": 240,
+              "col": 17,
+              "endCol": 20,
+              "raw": "2.5"
+            },
+            "borderColor": {
+              "line": 241,
+              "col": 17,
+              "endCol": 26,
+              "raw": "'#7C3AED'"
+            },
+            "alignItems": {
+              "line": 242,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 243,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "backgroundColor": {
+              "line": 244,
+              "col": 21,
+              "endCol": 34,
+              "raw": "'transparent'"
+            },
+            "boxShadow": {
+              "line": 245,
+              "col": 15,
+              "endCol": 49,
+              "raw": "'0 0 16px rgba(124, 58, 237, 0.4)'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:20": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 20
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.floatingButtonInner",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 247,
+          "properties": {
+            "width": {
+              "line": 248,
+              "col": 11,
+              "endCol": 13,
+              "raw": "46"
+            },
+            "height": {
+              "line": 249,
+              "col": 12,
+              "endCol": 14,
+              "raw": "46"
+            },
+            "borderRadius": {
+              "line": 250,
+              "col": 18,
+              "endCol": 20,
+              "raw": "23"
+            },
+            "backgroundColor": {
+              "line": 251,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#1A1A2E'"
+            },
+            "alignItems": {
+              "line": 252,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 253,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:27": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 27
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.tabRow",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 158,
+          "properties": {
+            "flexDirection": {
+              "line": 159,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 160,
+              "col": 16,
+              "endCol": 26,
+              "raw": "'flex-end'"
+            },
+            "justifyContent": {
+              "line": 161,
+              "col": 20,
+              "endCol": 34,
+              "raw": "'space-around'"
+            },
+            "paddingTop": {
+              "line": 162,
+              "col": 16,
+              "endCol": 18,
+              "raw": "10"
+            },
+            "paddingBottom": {
+              "line": 163,
+              "col": 19,
+              "endCol": 20,
+              "raw": "6"
+            },
+            "paddingHorizontal": {
+              "line": 164,
+              "col": 23,
+              "endCol": 24,
+              "raw": "8"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:45": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 45
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.centerTab",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 206,
+          "properties": {
+            "flex": {
+              "line": 207,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 208,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 209,
+              "col": 20,
+              "endCol": 30,
+              "raw": "'flex-end'"
+            },
+            "paddingTop": {
+              "line": 210,
+              "col": 16,
+              "endCol": 18,
+              "raw": "16"
+            },
+            "minHeight": {
+              "line": 211,
+              "col": 15,
+              "endCol": 17,
+              "raw": "48"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:46": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 46
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.centerTabPress",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 213,
+          "properties": {
+            "alignItems": {
+              "line": 214,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 215,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:47": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 47
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.auraLabelRow",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 217,
+          "properties": {
+            "flexDirection": {
+              "line": 218,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 219,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 220,
+              "col": 9,
+              "endCol": 10,
+              "raw": "3"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:49": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 49
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.tabLabel",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 197,
+          "properties": {
+            "fontSize": {
+              "line": 198,
+              "col": 14,
+              "endCol": 16,
+              "raw": "10"
+            },
+            "fontFamily": {
+              "line": 199,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "textAlign": {
+              "line": 201,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:62": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 62
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.tabItem",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 166,
+          "properties": {
+            "flex": {
+              "line": 167,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 168,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 169,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 170,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            },
+            "paddingVertical": {
+              "line": 171,
+              "col": 21,
+              "endCol": 22,
+              "raw": "4"
+            },
+            "minHeight": {
+              "line": 172,
+              "col": 15,
+              "endCol": 17,
+              "raw": "48"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:69": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 69
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.iconWrapper",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 174,
+          "properties": {
+            "position": {
+              "line": 175,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'relative'"
+            },
+            "alignItems": {
+              "line": 176,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 177,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "width": {
+              "line": 178,
+              "col": 11,
+              "endCol": 13,
+              "raw": "28"
+            },
+            "height": {
+              "line": 179,
+              "col": 12,
+              "endCol": 14,
+              "raw": "28"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:76": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 76
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.badge",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 181,
+          "properties": {
+            "position": {
+              "line": 182,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "top": {
+              "line": 183,
+              "col": 9,
+              "endCol": 11,
+              "raw": "-4"
+            },
+            "right": {
+              "line": 184,
+              "col": 11,
+              "endCol": 13,
+              "raw": "-8"
+            },
+            "width": {
+              "line": 185,
+              "col": 11,
+              "endCol": 13,
+              "raw": "16"
+            },
+            "height": {
+              "line": 186,
+              "col": 12,
+              "endCol": 14,
+              "raw": "16"
+            },
+            "borderRadius": {
+              "line": 187,
+              "col": 18,
+              "endCol": 19,
+              "raw": "8"
+            },
+            "backgroundColor": {
+              "line": 188,
+              "col": 21,
+              "endCol": 30,
+              "raw": "'#EF4444'"
+            },
+            "alignItems": {
+              "line": 189,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 190,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:77": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 77
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.badgeText",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 192,
+          "properties": {
+            "fontSize": {
+              "line": 193,
+              "col": 14,
+              "endCol": 15,
+              "raw": "9"
+            },
+            "fontFamily": {
+              "line": 194,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            },
+            "color": {
+              "line": 195,
+              "col": 11,
+              "endCol": 20,
+              "raw": "'#FFFFFF'"
+            }
+          }
+        }
+      ]
+    },
+    "CustomTabBar@app/(tabs)/_layout.tsx:81": {
+      "element": {
+        "file": "app/(tabs)/_layout.tsx",
+        "line": 81
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "tabStyles.tabLabel",
+          "file": "app/(tabs)/_layout.tsx",
+          "defLine": 197,
+          "properties": {
+            "fontSize": {
+              "line": 198,
+              "col": 14,
+              "endCol": 16,
+              "raw": "10"
+            },
+            "fontFamily": {
+              "line": 199,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "textAlign": {
+              "line": 201,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
         }
       ]
     }
