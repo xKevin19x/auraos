@@ -163,6 +163,21 @@ export default function DashboardScreen() {
     router.push('/(tabs)/reports');
   }, [router]);
 
+  const handleMenuOpen = useCallback(() => {
+    router.push('/(tabs)/profile');
+  }, [router]);
+
+  const handleViewDetails = useCallback(() => {
+    router.push('/(tabs)/chat');
+  }, [router]);
+
+  const handleViewCalendar = useCallback(() => {
+    router.push('/(tabs)/agents');
+  }, [router]);
+
+  const handleViewStocks = useCallback(() => {
+    router.push('/(tabs)/reports');
+  }, [router]);
 
   return (
     <View style={styles.screen}>
@@ -176,7 +191,7 @@ export default function DashboardScreen() {
       >
         {/* ─── Top Header Bar ───────────────────────────────────────── */}
         <View style={styles.topBar}>
-          <Pressable style={styles.menuButton} onPress={() => {}}>
+          <Pressable style={styles.menuButton} onPress={handleMenuOpen}>
             <Ionicons name="menu" size={24} color={Colors.textPrimary} />
           </Pressable>
           <Image source={auraLogo} style={styles.topBarLogo} contentFit="contain" />
@@ -263,7 +278,7 @@ export default function DashboardScreen() {
               Les parcelles Nord présentent une baisse d&apos;humidité de 18%.
               Une irrigation est recommandée dans les prochaines 24h.
             </Text>
-            <Pressable onPress={() => {}}>
+            <Pressable onPress={handleViewDetails}>
               <Text style={styles.linkText}>Voir détails {'>'}</Text>
             </Pressable>
           </View>
@@ -349,7 +364,7 @@ export default function DashboardScreen() {
                 <Text style={styles.eventInfo}>Équipe: 18 personnes</Text>
               </View>
             </View>
-            <Pressable onPress={() => {}}>
+            <Pressable onPress={handleViewCalendar}>
               <Text style={styles.linkText}>Voir calendrier {'>'}</Text>
             </Pressable>
           </View>
@@ -362,7 +377,7 @@ export default function DashboardScreen() {
               <Ionicons name="lock-closed" size={14} color={Colors.textSecondary} />
               <Text style={styles.chartTitle}>Stocks critiques</Text>
             </View>
-            <Pressable onPress={() => {}}>
+            <Pressable onPress={handleViewStocks}>
               <Text style={styles.linkText}>Voir tout {'>'}</Text>
             </Pressable>
           </View>
