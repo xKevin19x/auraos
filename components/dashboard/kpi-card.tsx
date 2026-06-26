@@ -2,14 +2,14 @@ import { View, Text, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors, BorderRadius, Typography, Spacing } from '@/lib/theme';
 
-interface KPICardProps {
+interface KpiCardProps {
   label: string;
   value: string;
   change: number;
   icon: string;
 }
 
-export function KPICard({ label, value, change, icon }: KPICardProps) {
+export function KPICard({ label, value, change, icon }: KpiCardProps) {
   const isPositive = change >= 0;
 
   return (
