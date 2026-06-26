@@ -16,6 +16,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import { ChatInput } from '@/components/chat/chat-input';
 import { useOnboardingStore, type OnboardingMessage, type BusinessProfile } from '@/store/onboardingStore';
+import { useDashboardStore } from '@/store/dashboardStore';
 import { useAuthStore } from '@/store/authStore';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
 
@@ -43,8 +44,10 @@ export default function OnboardingInterviewScreen() {
     sendMessage,
     startInterview,
     confirmPlan,
+    reset,
   } = useOnboardingStore();
 
+  const { generateAndSaveConfig } = useDashboardStore();
   const { user } = useAuthStore();
   const [confirmLoading, setConfirmLoading] = useState(false);
 
@@ -100,16 +103,20 @@ export default function OnboardingInterviewScreen() {
   );
 
   const handleConfirmPlan = useCallback(async () => {
-    if (!user?.id) return;
+    if (!user?.id || !businessProfile) return;
     setConfirmLoading(true);
     try {
       await confirmPlan(user.id);
+      // Pre-generate dashboard config so it's ready when dashboard loads
+      await generateAndSaveConfig(user.id, businessProfile);
+      // Clean up onboarding state
+      reset();
       router.replace('/(tabs)/dashboard');
     } catch {
       // Error is displayed via store
       setConfirmLoading(false);
     }
-  }, [confirmPlan, user?.id, router]);
+  }, [confirmPlan, generateAndSaveConfig, reset, user?.id, businessProfile, router]);
 
   const progressPercent = useMemo(() => {
     if (isComplete) return 100;

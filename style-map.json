@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1782503024425,
+  "generatedAt": 1782503135830,
   "entries": {
     "Card@components/ui/card.tsx:12": {
       "element": {
@@ -3524,6 +3524,1694 @@
               "col": 16,
               "endCol": 34,
               "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:132": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 132
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 365,
+          "properties": {
+            "flex": {
+              "line": 366,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:133": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 133
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 369,
+          "properties": {
+            "flex": {
+              "line": 370,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:135": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 135
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 375,
+          "properties": {
+            "flexDirection": {
+              "line": 376,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 377,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 378,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            },
+            "borderBottomWidth": {
+              "line": 381,
+              "col": 23,
+              "endCol": 24,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:136": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 136
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerLeft",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 385,
+          "properties": {
+            "flexDirection": {
+              "line": 386,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 387,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:137": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 137
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.auraAvatarSmall",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 390,
+          "properties": {
+            "width": {
+              "line": 391,
+              "col": 11,
+              "endCol": 13,
+              "raw": "36"
+            },
+            "height": {
+              "line": 392,
+              "col": 12,
+              "endCol": 14,
+              "raw": "36"
+            },
+            "borderRadius": {
+              "line": 393,
+              "col": 18,
+              "endCol": 20,
+              "raw": "18"
+            },
+            "alignItems": {
+              "line": 395,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 396,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "overflow": {
+              "line": 397,
+              "col": 14,
+              "endCol": 22,
+              "raw": "'hidden'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:138": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 138
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.auraAvatarImg",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 399,
+          "properties": {
+            "width": {
+              "line": 400,
+              "col": 11,
+              "endCol": 13,
+              "raw": "32"
+            },
+            "height": {
+              "line": 401,
+              "col": 12,
+              "endCol": 14,
+              "raw": "32"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:141": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 141
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 403,
+          "properties": {
+            "fontSize": {
+              "line": 406,
+              "col": 14,
+              "endCol": 16,
+              "raw": "15"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:142": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 142
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerSubtitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 408,
+          "properties": {}
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:145": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 145
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.progressContainer",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 412,
+          "properties": {
+            "alignItems": {
+              "line": 413,
+              "col": 16,
+              "endCol": 26,
+              "raw": "'flex-end'"
+            },
+            "gap": {
+              "line": 414,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:146": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 146
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.progressText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 416,
+          "properties": {
+            "fontFamily": {
+              "line": 419,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:147": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 147
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.progressBarBg",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 422,
+          "properties": {
+            "width": {
+              "line": 423,
+              "col": 11,
+              "endCol": 13,
+              "raw": "60"
+            },
+            "height": {
+              "line": 424,
+              "col": 12,
+              "endCol": 13,
+              "raw": "4"
+            },
+            "borderRadius": {
+              "line": 425,
+              "col": 18,
+              "endCol": 19,
+              "raw": "2"
+            },
+            "overflow": {
+              "line": 427,
+              "col": 14,
+              "endCol": 22,
+              "raw": "'hidden'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:148": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 148
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.progressBarFill",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 429,
+          "properties": {
+            "height": {
+              "line": 430,
+              "col": 12,
+              "endCol": 18,
+              "raw": "'100%'"
+            },
+            "borderRadius": {
+              "line": 431,
+              "col": 18,
+              "endCol": 19,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:154": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 154
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.messagesContainer",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 436,
+          "properties": {
+            "flex": {
+              "line": 437,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:167": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 167
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingRow",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 494,
+          "properties": {
+            "flexDirection": {
+              "line": 495,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 496,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:168": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 168
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingAvatarWrapper",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 499,
+          "properties": {
+            "width": {
+              "line": 500,
+              "col": 11,
+              "endCol": 13,
+              "raw": "26"
+            },
+            "height": {
+              "line": 501,
+              "col": 12,
+              "endCol": 14,
+              "raw": "26"
+            },
+            "borderRadius": {
+              "line": 502,
+              "col": 18,
+              "endCol": 20,
+              "raw": "13"
+            },
+            "alignItems": {
+              "line": 504,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 505,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:171": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 171
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingBubble",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 507,
+          "properties": {
+            "borderWidth": {
+              "line": 509,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 512,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:172": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 172
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDots",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 516,
+          "properties": {
+            "flexDirection": {
+              "line": 517,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "gap": {
+              "line": 518,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:173": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 173
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDot",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 520,
+          "properties": {
+            "width": {
+              "line": 521,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "height": {
+              "line": 522,
+              "col": 12,
+              "endCol": 13,
+              "raw": "6"
+            },
+            "borderRadius": {
+              "line": 523,
+              "col": 18,
+              "endCol": 19,
+              "raw": "3"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:174": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 174
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDot",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 520,
+          "properties": {
+            "width": {
+              "line": 521,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "height": {
+              "line": 522,
+              "col": 12,
+              "endCol": 13,
+              "raw": "6"
+            },
+            "borderRadius": {
+              "line": 523,
+              "col": 18,
+              "endCol": 19,
+              "raw": "3"
+            }
+          }
+        },
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDotDelay1",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 526,
+          "properties": {
+            "opacity": {
+              "line": 527,
+              "col": 13,
+              "endCol": 16,
+              "raw": "0.7"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:175": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 175
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDot",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 520,
+          "properties": {
+            "width": {
+              "line": 521,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "height": {
+              "line": 522,
+              "col": 12,
+              "endCol": 13,
+              "raw": "6"
+            },
+            "borderRadius": {
+              "line": 523,
+              "col": 18,
+              "endCol": 19,
+              "raw": "3"
+            }
+          }
+        },
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingDotDelay2",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 529,
+          "properties": {
+            "opacity": {
+              "line": 530,
+              "col": 13,
+              "endCol": 16,
+              "raw": "0.4"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:192": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 192
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorBanner",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 558,
+          "properties": {
+            "flexDirection": {
+              "line": 559,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 560,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:194": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 194
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 566,
+          "properties": {
+            "flex": {
+              "line": 569,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:201": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 201
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/onboarding-interview.tsx",
+          "properties": {
+            "flexGrow": {
+              "line": 204,
+              "col": 31,
+              "endCol": 32,
+              "raw": "0"
+            }
+          }
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:208": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 208
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "OnboardingInterviewScreen@app/onboarding-interview.tsx:216": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 216
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.quickReplyText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 551,
+          "properties": {
+            "fontFamily": {
+              "line": 554,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "MessageBubble@app/onboarding-interview.tsx:238": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 238
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.messageRow",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 446,
+          "properties": {
+            "flexDirection": {
+              "line": 447,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "MessageBubble@app/onboarding-interview.tsx:240": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 240
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.msgAvatarWrapper",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 456,
+          "properties": {
+            "width": {
+              "line": 457,
+              "col": 11,
+              "endCol": 13,
+              "raw": "26"
+            },
+            "height": {
+              "line": 458,
+              "col": 12,
+              "endCol": 14,
+              "raw": "26"
+            },
+            "borderRadius": {
+              "line": 459,
+              "col": 18,
+              "endCol": 20,
+              "raw": "13"
+            },
+            "alignItems": {
+              "line": 461,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 462,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "marginTop": {
+              "line": 463,
+              "col": 15,
+              "endCol": 16,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "MessageBubble@app/onboarding-interview.tsx:244": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 244
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.messageBubble",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 465,
+          "properties": {
+            "maxWidth": {
+              "line": 466,
+              "col": 14,
+              "endCol": 19,
+              "raw": "'80%'"
+            },
+            "borderCurve": {
+              "line": 468,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "MessageBubble@app/onboarding-interview.tsx:245": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 245
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.messageText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 482,
+          "properties": {
+            "lineHeight": {
+              "line": 484,
+              "col": 16,
+              "endCol": 18,
+              "raw": "22"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:264": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 264
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planCard",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 573,
+          "properties": {
+            "borderWidth": {
+              "line": 575,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 576,
+              "col": 17,
+              "endCol": 42,
+              "raw": "'rgba(124, 58, 237, 0.3)'"
+            },
+            "borderCurve": {
+              "line": 578,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:266": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 266
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 583,
+          "properties": {
+            "alignItems": {
+              "line": 584,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderBottomWidth": {
+              "line": 587,
+              "col": 23,
+              "endCol": 24,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:267": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 267
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planIconCircle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 590,
+          "properties": {
+            "width": {
+              "line": 591,
+              "col": 11,
+              "endCol": 13,
+              "raw": "48"
+            },
+            "height": {
+              "line": 592,
+              "col": 12,
+              "endCol": 14,
+              "raw": "48"
+            },
+            "borderRadius": {
+              "line": 593,
+              "col": 18,
+              "endCol": 20,
+              "raw": "24"
+            },
+            "alignItems": {
+              "line": 595,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 596,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:270": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 270
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 598,
+          "properties": {
+            "textAlign": {
+              "line": 601,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:271": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 271
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSubtitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 603,
+          "properties": {
+            "textAlign": {
+              "line": 606,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:277": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 277
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSection",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 608,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:278": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 278
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 611,
+          "properties": {
+            "flexDirection": {
+              "line": 612,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 613,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:280": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 280
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 616,
+          "properties": {
+            "textTransform": {
+              "line": 619,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 620,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:282": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 282
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionValue",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 622,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:286": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 286
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSection",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 608,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:287": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 287
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 611,
+          "properties": {
+            "flexDirection": {
+              "line": 612,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 613,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:289": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 289
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 616,
+          "properties": {
+            "textTransform": {
+              "line": 619,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 620,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:291": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 291
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionValue",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 622,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:295": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 295
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSection",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 608,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:296": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 296
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 611,
+          "properties": {
+            "flexDirection": {
+              "line": 612,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 613,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:298": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 298
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 616,
+          "properties": {
+            "textTransform": {
+              "line": 619,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 620,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:300": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 300
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChipRow",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 627,
+          "properties": {
+            "flexDirection": {
+              "line": 628,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "flexWrap": {
+              "line": 629,
+              "col": 14,
+              "endCol": 20,
+              "raw": "'wrap'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:302": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 302
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChip",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 633,
+          "properties": {
+            "flexDirection": {
+              "line": 634,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 635,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 636,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            },
+            "backgroundColor": {
+              "line": 640,
+              "col": 21,
+              "endCol": 46,
+              "raw": "'rgba(124, 58, 237, 0.1)'"
+            },
+            "borderWidth": {
+              "line": 641,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 642,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(124, 58, 237, 0.25)'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:304": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 304
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChipText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 644,
+          "properties": {
+            "fontFamily": {
+              "line": 647,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:311": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 311
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSection",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 608,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:312": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 312
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 611,
+          "properties": {
+            "flexDirection": {
+              "line": 612,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 613,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:314": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 314
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 616,
+          "properties": {
+            "textTransform": {
+              "line": 619,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 620,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:316": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 316
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChipRow",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 627,
+          "properties": {
+            "flexDirection": {
+              "line": 628,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "flexWrap": {
+              "line": 629,
+              "col": 14,
+              "endCol": 20,
+              "raw": "'wrap'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:318": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 318
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChipAlt",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 649,
+          "properties": {
+            "flexDirection": {
+              "line": 650,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 651,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 652,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            },
+            "borderWidth": {
+              "line": 657,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderColor": {
+              "line": 658,
+              "col": 17,
+              "endCol": 43,
+              "raw": "'rgba(16, 185, 129, 0.25)'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:320": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 320
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planChipTextAlt",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 660,
+          "properties": {
+            "fontFamily": {
+              "line": 663,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:327": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 327
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSection",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 608,
+          "properties": {}
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:328": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 328
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionHeader",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 611,
+          "properties": {
+            "flexDirection": {
+              "line": 612,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 613,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:330": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 330
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planSectionTitle",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 616,
+          "properties": {
+            "textTransform": {
+              "line": 619,
+              "col": 19,
+              "endCol": 30,
+              "raw": "'uppercase'"
+            },
+            "letterSpacing": {
+              "line": 620,
+              "col": 19,
+              "endCol": 22,
+              "raw": "0.5"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:333": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 333
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planGoalRow",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 665,
+          "properties": {
+            "flexDirection": {
+              "line": 666,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 667,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:335": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 335
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.planGoalText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 671,
+          "properties": {
+            "flex": {
+              "line": 674,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:341": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 341
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "PlanCard@app/onboarding-interview.tsx:355": {
+      "element": {
+        "file": "app/onboarding-interview.tsx",
+        "line": 355
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.confirmButtonText",
+          "file": "app/onboarding-interview.tsx",
+          "defLine": 696,
+          "properties": {
+            "fontSize": {
+              "line": 699,
+              "col": 14,
+              "endCol": 16,
+              "raw": "17"
             }
           }
         }
