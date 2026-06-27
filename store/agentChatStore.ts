@@ -10,12 +10,9 @@ interface AgentConversation {
 interface AgentChatState {
   conversations: Record<string, AgentConversation>;
   isTyping: boolean;
-  currentAgentId: string | null;
   error: string | null;
 
-  setCurrentAgent: (agentId: string) => void;
   sendMessage: (content: string, agent: Agent) => Promise<void>;
-  getMessages: (agentId: string) => AgentMessage[];
   clearConversation: (agentId: string) => void;
   clearError: () => void;
 }
@@ -30,12 +27,7 @@ function buildConversationHistory(messages: AgentMessage[]): string {
 export const useAgentChatStore = create<AgentChatState>()((set, get) => ({
   conversations: {},
   isTyping: false,
-  currentAgentId: null,
   error: null,
-
-  setCurrentAgent: (agentId: string) => {
-    set({ currentAgentId: agentId, error: null });
-  },
 
   sendMessage: async (content: string, agent: Agent) => {
     const state = get();
@@ -104,11 +96,6 @@ export const useAgentChatStore = create<AgentChatState>()((set, get) => ({
       const errorMessage = err instanceof Error ? err.message : 'Une erreur est survenue';
       set({ isTyping: false, error: errorMessage });
     }
-  },
-
-  getMessages: (agentId: string) => {
-    const state = get();
-    return state.conversations[agentId]?.messages ?? [];
   },
 
   clearConversation: (agentId: string) => {
