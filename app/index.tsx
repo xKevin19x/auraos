@@ -11,7 +11,7 @@ import { Colors, Spacing } from '@/lib/theme';
 
 const auraLogo = require('@/assets/aura-logo.png');
 
-const MIN_SPLASH_DURATION = 3000;
+const MIN_SPLASH_DURATION = 10000;
 
 const STATUS_MESSAGES = [
   'Initialisation...',
