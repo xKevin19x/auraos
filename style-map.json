@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1782522902172,
+  "generatedAt": 1782523508849,
   "entries": {
     "Button@components/ui/button.tsx:37": {
       "element": {
@@ -2425,503 +2425,6 @@
         {
           "origin": "dynamic",
           "resolvable": false
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:36": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 36
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.centered",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 113,
-          "properties": {
-            "flex": {
-              "line": 114,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "alignItems": {
-              "line": 116,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 117,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:38": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 38
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.loadingText",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 120,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:45": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 45
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.centered",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 113,
-          "properties": {
-            "flex": {
-              "line": 114,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            },
-            "alignItems": {
-              "line": 116,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 117,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:47": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 47
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorTitle",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 124,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:48": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 48
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.errorDesc",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 128,
-          "properties": {
-            "textAlign": {
-              "line": 131,
-              "col": 15,
-              "endCol": 23,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:49": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 49
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.retryButton",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 133,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:50": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 50
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.retryText",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 140,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:57": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 57
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.container",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 105,
-          "properties": {
-            "flex": {
-              "line": 106,
-              "col": 10,
-              "endCol": 11,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:65": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 65
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.header",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 144,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:66": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 66
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.title",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 147,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:67": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 67
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.subtitle",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 151,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:73": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 73
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statsRow",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 155,
-          "properties": {
-            "flexDirection": {
-              "line": 156,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "borderCurve": {
-              "line": 160,
-              "col": 17,
-              "endCol": 29,
-              "raw": "'continuous'"
-            },
-            "borderWidth": {
-              "line": 162,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:74": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 74
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statItem",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 165,
-          "properties": {
-            "flexDirection": {
-              "line": 166,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 167,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:75": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 75
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statDot",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 170,
-          "properties": {
-            "width": {
-              "line": 171,
-              "col": 11,
-              "endCol": 12,
-              "raw": "8"
-            },
-            "height": {
-              "line": 172,
-              "col": 12,
-              "endCol": 13,
-              "raw": "8"
-            },
-            "borderRadius": {
-              "line": 173,
-              "col": 18,
-              "endCol": 19,
-              "raw": "4"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:76": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 76
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statText",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 175,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:80": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 80
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statItem",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 165,
-          "properties": {
-            "flexDirection": {
-              "line": 166,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 167,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:81": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 81
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statDot",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 170,
-          "properties": {
-            "width": {
-              "line": 171,
-              "col": 11,
-              "endCol": 12,
-              "raw": "8"
-            },
-            "height": {
-              "line": 172,
-              "col": 12,
-              "endCol": 13,
-              "raw": "8"
-            },
-            "borderRadius": {
-              "line": 173,
-              "col": 18,
-              "endCol": 19,
-              "raw": "4"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:82": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 82
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statText",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 175,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:86": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 86
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statItem",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 165,
-          "properties": {
-            "flexDirection": {
-              "line": 166,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "alignItems": {
-              "line": 167,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:87": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 87
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statDot",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 170,
-          "properties": {
-            "width": {
-              "line": 171,
-              "col": 11,
-              "endCol": 12,
-              "raw": "8"
-            },
-            "height": {
-              "line": 172,
-              "col": 12,
-              "endCol": 13,
-              "raw": "8"
-            },
-            "borderRadius": {
-              "line": 173,
-              "col": 18,
-              "endCol": 19,
-              "raw": "4"
-            }
-          }
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:88": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 88
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.statText",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 175,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentsScreen@app/(tabs)/agents.tsx:95": {
-      "element": {
-        "file": "app/(tabs)/agents.tsx",
-        "line": 95
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.agentList",
-          "file": "app/(tabs)/agents.tsx",
-          "defLine": 179,
-          "properties": {}
         }
       ]
     },
@@ -10690,195 +10193,6 @@
         }
       ]
     },
-    "AgentCard@components/agents/agent-card.tsx:39": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 39
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.container",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 82,
-          "properties": {
-            "borderCurve": {
-              "line": 85,
-              "col": 17,
-              "endCol": 29,
-              "raw": "'continuous'"
-            },
-            "borderWidth": {
-              "line": 87,
-              "col": 17,
-              "endCol": 18,
-              "raw": "1"
-            }
-          }
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:40": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 40
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.header",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 91,
-          "properties": {
-            "flexDirection": {
-              "line": 92,
-              "col": 19,
-              "endCol": 24,
-              "raw": "'row'"
-            },
-            "justifyContent": {
-              "line": 93,
-              "col": 20,
-              "endCol": 35,
-              "raw": "'space-between'"
-            },
-            "alignItems": {
-              "line": 94,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:41": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 41
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.iconWrapper",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 96,
-          "properties": {
-            "width": {
-              "line": 97,
-              "col": 11,
-              "endCol": 13,
-              "raw": "40"
-            },
-            "height": {
-              "line": 98,
-              "col": 12,
-              "endCol": 14,
-              "raw": "40"
-            },
-            "alignItems": {
-              "line": 101,
-              "col": 16,
-              "endCol": 24,
-              "raw": "'center'"
-            },
-            "justifyContent": {
-              "line": 102,
-              "col": 20,
-              "endCol": 28,
-              "raw": "'center'"
-            }
-          }
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:50": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 50
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.content",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 104,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:51": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 51
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.name",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 107,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:52": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 52
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.description",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 111,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:53": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 53
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.category",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 115,
-          "properties": {}
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:55": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 55
-      },
-      "styles": [
-        {
-          "origin": "dynamic",
-          "resolvable": false
-        }
-      ]
-    },
-    "AgentCard@components/agents/agent-card.tsx:68": {
-      "element": {
-        "file": "components/agents/agent-card.tsx",
-        "line": 68
-      },
-      "styles": [
-        {
-          "origin": "stylesheet",
-          "ref": "styles.actionText",
-          "file": "components/agents/agent-card.tsx",
-          "defLine": 137,
-          "properties": {}
-        }
-      ]
-    },
     "MessageBubble@components/chat/message-bubble.tsx:14": {
       "element": {
         "file": "components/chat/message-bubble.tsx",
@@ -11329,6 +10643,1630 @@
               "raw": "'Inter_500Medium'"
             }
           }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:52": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 52
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.centered",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 134,
+          "properties": {
+            "flex": {
+              "line": 135,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 137,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 138,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:54": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 54
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loadingText",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 141,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:61": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 61
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.centered",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 134,
+          "properties": {
+            "flex": {
+              "line": 135,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 137,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 138,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:63": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 63
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorTitle",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 145,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:64": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 64
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorDesc",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 149,
+          "properties": {
+            "textAlign": {
+              "line": 152,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:65": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 65
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.retryButton",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 154,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:66": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 66
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.retryText",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 161,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:73": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 73
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 126,
+          "properties": {
+            "flex": {
+              "line": 127,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:81": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 81
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 165,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:82": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 82
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.title",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 168,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:83": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 83
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.subtitle",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 172,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:89": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 89
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statsRow",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 176,
+          "properties": {
+            "flexDirection": {
+              "line": 177,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "borderCurve": {
+              "line": 181,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 183,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:90": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 90
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statItem",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 186,
+          "properties": {
+            "flexDirection": {
+              "line": 187,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 188,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:91": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 91
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statDot",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 191,
+          "properties": {
+            "width": {
+              "line": 192,
+              "col": 11,
+              "endCol": 12,
+              "raw": "8"
+            },
+            "height": {
+              "line": 193,
+              "col": 12,
+              "endCol": 13,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 194,
+              "col": 18,
+              "endCol": 19,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:92": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 92
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statText",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 196,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:96": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 96
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statItem",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 186,
+          "properties": {
+            "flexDirection": {
+              "line": 187,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 188,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:97": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 97
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statDot",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 191,
+          "properties": {
+            "width": {
+              "line": 192,
+              "col": 11,
+              "endCol": 12,
+              "raw": "8"
+            },
+            "height": {
+              "line": 193,
+              "col": 12,
+              "endCol": 13,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 194,
+              "col": 18,
+              "endCol": 19,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:98": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 98
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statText",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 196,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:102": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 102
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statItem",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 186,
+          "properties": {
+            "flexDirection": {
+              "line": 187,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 188,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:103": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 103
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statDot",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 191,
+          "properties": {
+            "width": {
+              "line": 192,
+              "col": 11,
+              "endCol": 12,
+              "raw": "8"
+            },
+            "height": {
+              "line": 193,
+              "col": 12,
+              "endCol": 13,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 194,
+              "col": 18,
+              "endCol": 19,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:104": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 104
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statText",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 196,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentsScreen@app/(tabs)/agents.tsx:111": {
+      "element": {
+        "file": "app/(tabs)/agents.tsx",
+        "line": 111
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentList",
+          "file": "app/(tabs)/agents.tsx",
+          "defLine": 200,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:52": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 52
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 108,
+          "properties": {
+            "borderCurve": {
+              "line": 111,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 113,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:53": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 53
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 117,
+          "properties": {
+            "flexDirection": {
+              "line": 118,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 119,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            },
+            "alignItems": {
+              "line": 120,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:54": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 54
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.iconWrapper",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 122,
+          "properties": {
+            "width": {
+              "line": 123,
+              "col": 11,
+              "endCol": 13,
+              "raw": "40"
+            },
+            "height": {
+              "line": 124,
+              "col": 12,
+              "endCol": 14,
+              "raw": "40"
+            },
+            "alignItems": {
+              "line": 126,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 127,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:63": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 63
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.content",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 129,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:64": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 64
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.name",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 132,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:65": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 65
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.description",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 136,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:66": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 66
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.category",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 140,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:68": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 68
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.actionsRow",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 145,
+          "properties": {
+            "flexDirection": {
+              "line": 146,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:69": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 69
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:78": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 78
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.chatButtonText",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 161,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:80": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 80
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "AgentCard@components/agents/agent-card.tsx:93": {
+      "element": {
+        "file": "components/agents/agent-card.tsx",
+        "line": 93
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.toggleText",
+          "file": "components/agents/agent-card.tsx",
+          "defLine": 182,
+          "properties": {
+            "fontFamily": {
+              "line": 184,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentMessageBubble@components/agents/agent-chat-screen.tsx:44": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 44
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "bubbleStyles.container",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 235,
+          "properties": {
+            "flexDirection": {
+              "line": 236,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "AgentMessageBubble@components/agents/agent-chat-screen.tsx:46": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 46
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "bubbleStyles.avatarWrapper",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 246,
+          "properties": {
+            "width": {
+              "line": 247,
+              "col": 11,
+              "endCol": 13,
+              "raw": "26"
+            },
+            "height": {
+              "line": 248,
+              "col": 12,
+              "endCol": 14,
+              "raw": "26"
+            },
+            "borderRadius": {
+              "line": 249,
+              "col": 18,
+              "endCol": 20,
+              "raw": "13"
+            },
+            "alignItems": {
+              "line": 250,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 251,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "marginTop": {
+              "line": 252,
+              "col": 15,
+              "endCol": 16,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "AgentMessageBubble@components/agents/agent-chat-screen.tsx:50": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 50
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "bubbleStyles.bubble",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 254,
+          "properties": {
+            "maxWidth": {
+              "line": 255,
+              "col": 14,
+              "endCol": 19,
+              "raw": "'78%'"
+            },
+            "borderCurve": {
+              "line": 257,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "AgentMessageBubble@components/agents/agent-chat-screen.tsx:51": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 51
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "bubbleStyles.text",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 271,
+          "properties": {}
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "AgentMessageBubble@components/agents/agent-chat-screen.tsx:54": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 54
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "bubbleStyles.timestamp",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 280,
+          "properties": {}
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:111": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 111
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.emptyContainer",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 368,
+          "properties": {
+            "alignItems": {
+              "line": 369,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:112": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 112
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.emptyIcon",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 373,
+          "properties": {
+            "width": {
+              "line": 374,
+              "col": 11,
+              "endCol": 13,
+              "raw": "72"
+            },
+            "height": {
+              "line": 375,
+              "col": 12,
+              "endCol": 14,
+              "raw": "72"
+            },
+            "borderRadius": {
+              "line": 376,
+              "col": 18,
+              "endCol": 20,
+              "raw": "36"
+            },
+            "alignItems": {
+              "line": 377,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 378,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:119": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 119
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.emptyTitle",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 381,
+          "properties": {
+            "textAlign": {
+              "line": 384,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:120": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 120
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.emptySubtitle",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 386,
+          "properties": {
+            "textAlign": {
+              "line": 389,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            },
+            "lineHeight": {
+              "line": 390,
+              "col": 16,
+              "endCol": 18,
+              "raw": "22"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:123": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 123
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.domainBadge",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 392,
+          "properties": {
+            "flexDirection": {
+              "line": 393,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 394,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderWidth": {
+              "line": 401,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:124": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 124
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.domainDot",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 404,
+          "properties": {
+            "width": {
+              "line": 405,
+              "col": 11,
+              "endCol": 12,
+              "raw": "8"
+            },
+            "height": {
+              "line": 406,
+              "col": 12,
+              "endCol": 13,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 407,
+              "col": 18,
+              "endCol": 19,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "renderEmpty@components/agents/agent-chat-screen.tsx:125": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 125
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.domainText",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 409,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:133": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 133
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.flex",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 294,
+          "properties": {
+            "flex": {
+              "line": 295,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:138": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 138
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 297,
+          "properties": {
+            "flex": {
+              "line": 298,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:140": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 140
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.header",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 301,
+          "properties": {
+            "flexDirection": {
+              "line": 302,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 303,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderBottomWidth": {
+              "line": 307,
+              "col": 23,
+              "endCol": 24,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:141": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 141
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.backButton",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 309,
+          "properties": {
+            "width": {
+              "line": 310,
+              "col": 11,
+              "endCol": 13,
+              "raw": "36"
+            },
+            "height": {
+              "line": 311,
+              "col": 12,
+              "endCol": 14,
+              "raw": "36"
+            },
+            "borderRadius": {
+              "line": 312,
+              "col": 18,
+              "endCol": 20,
+              "raw": "18"
+            },
+            "alignItems": {
+              "line": 314,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 315,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:144": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 144
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerIcon",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 317,
+          "properties": {
+            "width": {
+              "line": 318,
+              "col": 11,
+              "endCol": 13,
+              "raw": "36"
+            },
+            "height": {
+              "line": 319,
+              "col": 12,
+              "endCol": 14,
+              "raw": "36"
+            },
+            "borderRadius": {
+              "line": 320,
+              "col": 18,
+              "endCol": 20,
+              "raw": "18"
+            },
+            "alignItems": {
+              "line": 321,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 322,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:151": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 151
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerText",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 324,
+          "properties": {
+            "flex": {
+              "line": 325,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 326,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:152": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 152
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerTitle",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 328,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:153": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 153
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.headerDomain",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 332,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:158": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 158
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.clearButton",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 335,
+          "properties": {
+            "width": {
+              "line": 336,
+              "col": 11,
+              "endCol": 13,
+              "raw": "36"
+            },
+            "height": {
+              "line": 337,
+              "col": 12,
+              "endCol": 14,
+              "raw": "36"
+            },
+            "borderRadius": {
+              "line": 338,
+              "col": 18,
+              "endCol": 20,
+              "raw": "18"
+            },
+            "alignItems": {
+              "line": 340,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 341,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:166": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 166
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorBanner",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 343,
+          "properties": {
+            "flexDirection": {
+              "line": 344,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 345,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderCurve": {
+              "line": 353,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:168": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 168
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorText",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 355,
+          "properties": {
+            "flex": {
+              "line": 358,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:186": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 186
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingIndicator",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 412,
+          "properties": {
+            "flexDirection": {
+              "line": 413,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 414,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:187": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 187
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingAvatar",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 418,
+          "properties": {
+            "width": {
+              "line": 419,
+              "col": 11,
+              "endCol": 13,
+              "raw": "22"
+            },
+            "height": {
+              "line": 420,
+              "col": 12,
+              "endCol": 14,
+              "raw": "22"
+            },
+            "borderRadius": {
+              "line": 421,
+              "col": 18,
+              "endCol": 20,
+              "raw": "11"
+            },
+            "alignItems": {
+              "line": 422,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 423,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:191": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 191
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.typingText",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 425,
+          "properties": {}
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:198": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 198
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.inputContainer",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 429,
+          "properties": {
+            "borderTopWidth": {
+              "line": 433,
+              "col": 20,
+              "endCol": 21,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:199": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 199
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.inputWrapper",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 436,
+          "properties": {
+            "flexDirection": {
+              "line": 437,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 438,
+              "col": 16,
+              "endCol": 26,
+              "raw": "'flex-end'"
+            },
+            "borderCurve": {
+              "line": 441,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "borderWidth": {
+              "line": 442,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:200": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 200
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.input",
+          "file": "components/agents/agent-chat-screen.tsx",
+          "defLine": 448,
+          "properties": {
+            "flex": {
+              "line": 449,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "fontSize": {
+              "line": 450,
+              "col": 14,
+              "endCol": 16,
+              "raw": "15"
+            },
+            "fontFamily": {
+              "line": 451,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            },
+            "maxHeight": {
+              "line": 453,
+              "col": 15,
+              "endCol": 18,
+              "raw": "100"
+            }
+          }
+        }
+      ]
+    },
+    "AgentChatScreen@components/agents/agent-chat-screen.tsx:212": {
+      "element": {
+        "file": "components/agents/agent-chat-screen.tsx",
+        "line": 212
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
         }
       ]
     }

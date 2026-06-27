@@ -28,7 +28,18 @@ export interface Agent {
   status: 'active' | 'idle' | 'error';
   icon: string;
   category: string;
+  domain: string;
+  color: string;
+  systemPrompt: string;
   lastActive?: string;
+}
+
+export interface AgentMessage {
+  id: string;
+  agentId: string;
+  content: string;
+  role: 'user' | 'assistant';
+  timestamp: string;
 }
 
 export interface Message {

@@ -1,4 +1,4 @@
-import { useEffect, useCallback } from 'react';
+import { useEffect, useCallback, useState } from 'react';
 import {
   View,
   Text,
@@ -10,12 +10,15 @@ import {
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AgentCard } from '@/components/agents/agent-card';
+import { AgentChatScreen } from '@/components/agents/agent-chat-screen';
 import { useAgentStore } from '@/store/agentStore';
 import { Colors, Typography, Spacing, BorderRadius } from '@/lib/theme';
+import type { Agent } from '@/store/types';
 
 export default function AgentsScreen() {
   const insets = useSafeAreaInsets();
   const { agents, isLoading, error, loadAgents, toggleAgent } = useAgentStore();
+  const [selectedAgent, setSelectedAgent] = useState<Agent | null>(null);
 
   useEffect(() => {
     loadAgents();
@@ -29,7 +32,20 @@ export default function AgentsScreen() {
     loadAgents();
   }, [loadAgents]);
 
+  const handleOpenChat = useCallback((agent: Agent) => {
+    setSelectedAgent(agent);
+  }, []);
+
+  const handleCloseChat = useCallback(() => {
+    setSelectedAgent(null);
+  }, []);
+
   const activeCount = agents.filter((a) => a.status === 'active').length;
+
+  // Show agent chat screen when an agent is selected
+  if (selectedAgent) {
+    return <AgentChatScreen agent={selectedAgent} onBack={handleCloseChat} />;
+  }
 
   if (isLoading && agents.length === 0) {
     return (
@@ -94,7 +110,12 @@ export default function AgentsScreen() {
       {/* Agent list */}
       <View style={styles.agentList}>
         {agents.map((agent) => (
-          <AgentCard key={agent.id} agent={agent} onToggle={handleToggle} />
+          <AgentCard
+            key={agent.id}
+            agent={agent}
+            onToggle={handleToggle}
+            onChat={handleOpenChat}
+          />
         ))}
       </View>
     </ScrollView>
