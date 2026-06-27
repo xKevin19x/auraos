@@ -157,10 +157,10 @@ const tabStyles = StyleSheet.create({
   },
   tabRow: {
     flexDirection: 'row',
-    alignItems: 'flex-end',
+    alignItems: 'center',
     justifyContent: 'space-around',
     paddingTop: 10,
-    paddingBottom: 6,
+    paddingBottom: 14,
     paddingHorizontal: 8,
   },
   tabItem: {
