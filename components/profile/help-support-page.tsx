@@ -26,13 +26,13 @@ function showAlert(title: string, message: string) {
   }
 }
 
-interface FAQItem {
+interface FaqItem {
   id: string;
   question: string;
   answer: string;
 }
 
-const faqItems: FAQItem[] = [
+const faqItems: FaqItem[] = [
   {
     id: '1',
     question: 'Comment ajouter un nouvel agent IA ?',
