@@ -1,7 +1,2694 @@
 {
   "version": 1,
-  "generatedAt": 1782524820711,
+  "generatedAt": 1782525360851,
   "entries": {
+    "DashboardScreen@app/(tabs)/dashboard.tsx:64": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 64
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loadingContainer",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 427,
+          "properties": {
+            "flex": {
+              "line": 428,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 430,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 431,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:66": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 66
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.loadingText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 434,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:74": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 74
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorContainer",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 438,
+          "properties": {
+            "flex": {
+              "line": 439,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "alignItems": {
+              "line": 441,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 442,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:76": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 76
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 446,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:77": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 77
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.errorMessage",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 450,
+          "properties": {
+            "textAlign": {
+              "line": 453,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:78": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 78
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.retryButton",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 455,
+          "properties": {
+            "borderCurve": {
+              "line": 460,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:79": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 79
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.retryText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 462,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:89": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 89
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.screen",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 414,
+          "properties": {
+            "flex": {
+              "line": 415,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:90": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 90
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.container",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 418,
+          "properties": {
+            "flex": {
+              "line": 419,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:106": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 106
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.topBar",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 468,
+          "properties": {
+            "flexDirection": {
+              "line": 469,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 470,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 471,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:107": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 107
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.topBarLogo",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 473,
+          "properties": {
+            "width": {
+              "line": 474,
+              "col": 11,
+              "endCol": 13,
+              "raw": "44"
+            },
+            "height": {
+              "line": 475,
+              "col": 12,
+              "endCol": 14,
+              "raw": "44"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:108": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 108
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.notifButton",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 477,
+          "properties": {
+            "width": {
+              "line": 478,
+              "col": 11,
+              "endCol": 13,
+              "raw": "44"
+            },
+            "height": {
+              "line": 479,
+              "col": 12,
+              "endCol": 14,
+              "raw": "44"
+            },
+            "alignItems": {
+              "line": 480,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 481,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:110": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 110
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.notifBadge",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 483,
+          "properties": {
+            "position": {
+              "line": 484,
+              "col": 14,
+              "endCol": 24,
+              "raw": "'absolute'"
+            },
+            "top": {
+              "line": 485,
+              "col": 9,
+              "endCol": 10,
+              "raw": "6"
+            },
+            "right": {
+              "line": 486,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "width": {
+              "line": 487,
+              "col": 11,
+              "endCol": 13,
+              "raw": "16"
+            },
+            "height": {
+              "line": 488,
+              "col": 12,
+              "endCol": 14,
+              "raw": "16"
+            },
+            "borderRadius": {
+              "line": 489,
+              "col": 18,
+              "endCol": 19,
+              "raw": "8"
+            },
+            "alignItems": {
+              "line": 491,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 492,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:111": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 111
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.notifBadgeText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 494,
+          "properties": {
+            "fontSize": {
+              "line": 495,
+              "col": 14,
+              "endCol": 15,
+              "raw": "9"
+            },
+            "fontFamily": {
+              "line": 496,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            },
+            "color": {
+              "line": 497,
+              "col": 11,
+              "endCol": 17,
+              "raw": "'#fff'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:119": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 119
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingSection",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 502,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:120": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 120
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 505,
+          "properties": {
+            "flexDirection": {
+              "line": 506,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 507,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 508,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:121": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 121
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingLeft",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 511,
+          "properties": {
+            "flexDirection": {
+              "line": 512,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 513,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "flex": {
+              "line": 515,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:122": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 122
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.avatarCircle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 517,
+          "properties": {
+            "width": {
+              "line": 518,
+              "col": 11,
+              "endCol": 13,
+              "raw": "48"
+            },
+            "height": {
+              "line": 519,
+              "col": 12,
+              "endCol": 14,
+              "raw": "48"
+            },
+            "borderRadius": {
+              "line": 520,
+              "col": 18,
+              "endCol": 20,
+              "raw": "24"
+            },
+            "alignItems": {
+              "line": 522,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 523,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "overflow": {
+              "line": 524,
+              "col": 14,
+              "endCol": 22,
+              "raw": "'hidden'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:124": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 124
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.avatarImage",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 526,
+          "properties": {
+            "width": {
+              "line": 527,
+              "col": 11,
+              "endCol": 13,
+              "raw": "48"
+            },
+            "height": {
+              "line": 528,
+              "col": 12,
+              "endCol": 14,
+              "raw": "48"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:130": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 130
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.avatarInitial",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 530,
+          "properties": {
+            "fontSize": {
+              "line": 531,
+              "col": 14,
+              "endCol": 16,
+              "raw": "20"
+            },
+            "fontFamily": {
+              "line": 532,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:135": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 135
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 535,
+          "properties": {
+            "flex": {
+              "line": 536,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 537,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:136": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 136
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 539,
+          "properties": {
+            "fontSize": {
+              "line": 540,
+              "col": 14,
+              "endCol": 16,
+              "raw": "18"
+            },
+            "fontFamily": {
+              "line": 541,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:139": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 139
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.greetingCompany",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 544,
+          "properties": {
+            "fontSize": {
+              "line": 545,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 546,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:147": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 147
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.industryBadge",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 549,
+          "properties": {
+            "flexDirection": {
+              "line": 550,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 551,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 552,
+              "col": 9,
+              "endCol": 10,
+              "raw": "6"
+            },
+            "borderWidth": {
+              "line": 554,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 557,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "maxWidth": {
+              "line": 560,
+              "col": 14,
+              "endCol": 17,
+              "raw": "140"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:153": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 153
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.industryLabel",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 562,
+          "properties": {
+            "fontSize": {
+              "line": 563,
+              "col": 14,
+              "endCol": 16,
+              "raw": "11"
+            },
+            "fontFamily": {
+              "line": 564,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:161": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 161
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusBar",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 567,
+          "properties": {
+            "flexDirection": {
+              "line": 568,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 569,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderCurve": {
+              "line": 573,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:162": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 162
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusDot",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 577,
+          "properties": {
+            "width": {
+              "line": 578,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "height": {
+              "line": 579,
+              "col": 12,
+              "endCol": 13,
+              "raw": "6"
+            },
+            "borderRadius": {
+              "line": 580,
+              "col": 18,
+              "endCol": 19,
+              "raw": "3"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:163": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 163
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.statusText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 583,
+          "properties": {
+            "fontSize": {
+              "line": 584,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 585,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:169": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 169
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.section",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 614,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:170": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 170
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 617,
+          "properties": {
+            "flexDirection": {
+              "line": 618,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 619,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 620,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:171": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 171
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 622,
+          "properties": {
+            "fontSize": {
+              "line": 623,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 624,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:173": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 173
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.seeAllText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 632,
+          "properties": {
+            "fontSize": {
+              "line": 633,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 634,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:176": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 176
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/dashboard.tsx",
+          "properties": {
+            "flexGrow": {
+              "line": 179,
+              "col": 33,
+              "endCol": 34,
+              "raw": "0"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:191": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 191
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.section",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 614,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:192": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 192
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 622,
+          "properties": {
+            "fontSize": {
+              "line": 623,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 624,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:193": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 193
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.quickActionsGrid",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 693,
+          "properties": {
+            "flexDirection": {
+              "line": 694,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "flexWrap": {
+              "line": 695,
+              "col": 14,
+              "endCol": 20,
+              "raw": "'wrap'"
+            },
+            "gap": {
+              "line": 696,
+              "col": 9,
+              "endCol": 11,
+              "raw": "10"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:207": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 207
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.section",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 614,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:208": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 208
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 617,
+          "properties": {
+            "flexDirection": {
+              "line": 618,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 619,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 620,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:209": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 209
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitleRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 627,
+          "properties": {
+            "flexDirection": {
+              "line": 628,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 629,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:211": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 211
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 622,
+          "properties": {
+            "fontSize": {
+              "line": 623,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 624,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:214": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 214
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.insightsContainer",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 729,
+          "properties": {
+            "gap": {
+              "line": 730,
+              "col": 9,
+              "endCol": 11,
+              "raw": "10"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:224": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 224
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.section",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 614,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:225": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 225
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 617,
+          "properties": {
+            "flexDirection": {
+              "line": 618,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 619,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 620,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:226": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 226
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitleRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 627,
+          "properties": {
+            "flexDirection": {
+              "line": 628,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 629,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:228": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 228
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 622,
+          "properties": {
+            "fontSize": {
+              "line": 623,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 624,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:231": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 231
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.seeAllText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 632,
+          "properties": {
+            "fontSize": {
+              "line": 633,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 634,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:234": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 234
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentsContainer",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 758,
+          "properties": {
+            "borderWidth": {
+              "line": 760,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 763,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "overflow": {
+              "line": 764,
+              "col": 14,
+              "endCol": 22,
+              "raw": "'hidden'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:244": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 244
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.section",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 614,
+          "properties": {}
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:245": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 245
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 617,
+          "properties": {
+            "flexDirection": {
+              "line": 618,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 619,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 620,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:246": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 246
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitleRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 627,
+          "properties": {
+            "flexDirection": {
+              "line": 628,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 629,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:248": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 248
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.sectionTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 622,
+          "properties": {
+            "fontSize": {
+              "line": 623,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 624,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:251": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 251
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalsContainer",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 812,
+          "properties": {
+            "borderWidth": {
+              "line": 814,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 817,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:260": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 260
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:264": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 264
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.askAuraLeft",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 869,
+          "properties": {
+            "flexDirection": {
+              "line": 870,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 871,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "flex": {
+              "line": 873,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:265": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 265
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.askAuraIcon",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 875,
+          "properties": {
+            "width": {
+              "line": 876,
+              "col": 11,
+              "endCol": 13,
+              "raw": "40"
+            },
+            "height": {
+              "line": 877,
+              "col": 12,
+              "endCol": 14,
+              "raw": "40"
+            },
+            "borderRadius": {
+              "line": 878,
+              "col": 18,
+              "endCol": 20,
+              "raw": "20"
+            },
+            "alignItems": {
+              "line": 880,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 881,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:268": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 268
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.askAuraText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 883,
+          "properties": {
+            "flex": {
+              "line": 884,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 885,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:269": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 269
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.askAuraTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 887,
+          "properties": {
+            "fontSize": {
+              "line": 888,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 889,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "DashboardScreen@app/(tabs)/dashboard.tsx:270": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 270
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.askAuraSubtitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 892,
+          "properties": {
+            "fontSize": {
+              "line": 893,
+              "col": 14,
+              "endCol": 16,
+              "raw": "11"
+            },
+            "fontFamily": {
+              "line": 894,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:296": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 296
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiCard",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 643,
+          "properties": {
+            "borderWidth": {
+              "line": 645,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 648,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "padding": {
+              "line": 649,
+              "col": 13,
+              "endCol": 15,
+              "raw": "14"
+            },
+            "width": {
+              "line": 650,
+              "col": 11,
+              "endCol": 14,
+              "raw": "155"
+            },
+            "gap": {
+              "line": 651,
+              "col": 9,
+              "endCol": 10,
+              "raw": "6"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:297": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 297
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 653,
+          "properties": {
+            "flexDirection": {
+              "line": 654,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 655,
+              "col": 20,
+              "endCol": 35,
+              "raw": "'space-between'"
+            },
+            "alignItems": {
+              "line": 656,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:298": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 298
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiIconCircle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 658,
+          "properties": {
+            "width": {
+              "line": 659,
+              "col": 11,
+              "endCol": 13,
+              "raw": "30"
+            },
+            "height": {
+              "line": 660,
+              "col": 12,
+              "endCol": 14,
+              "raw": "30"
+            },
+            "borderRadius": {
+              "line": 661,
+              "col": 18,
+              "endCol": 20,
+              "raw": "15"
+            },
+            "alignItems": {
+              "line": 662,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 663,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:302": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 302
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiValue",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 665,
+          "properties": {
+            "fontSize": {
+              "line": 666,
+              "col": 14,
+              "endCol": 16,
+              "raw": "22"
+            },
+            "fontFamily": {
+              "line": 667,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:304": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 304
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiUnit",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 671,
+          "properties": {
+            "fontSize": {
+              "line": 672,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 673,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:306": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 306
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiLabel",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 676,
+          "properties": {
+            "fontSize": {
+              "line": 677,
+              "col": 14,
+              "endCol": 16,
+              "raw": "11"
+            },
+            "fontFamily": {
+              "line": 678,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:307": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 307
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiChangeRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 681,
+          "properties": {
+            "flexDirection": {
+              "line": 682,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 683,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 684,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "KpiCard@app/(tabs)/dashboard.tsx:309": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 309
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.kpiChangeText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 686,
+          "properties": {
+            "fontSize": {
+              "line": 687,
+              "col": 14,
+              "endCol": 16,
+              "raw": "11"
+            },
+            "fontFamily": {
+              "line": 688,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "QuickActionCard@app/(tabs)/dashboard.tsx:317": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 317
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "QuickActionCard@app/(tabs)/dashboard.tsx:321": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 321
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.quickActionIcon",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 714,
+          "properties": {
+            "width": {
+              "line": 715,
+              "col": 11,
+              "endCol": 13,
+              "raw": "40"
+            },
+            "height": {
+              "line": 716,
+              "col": 12,
+              "endCol": 14,
+              "raw": "40"
+            },
+            "borderRadius": {
+              "line": 717,
+              "col": 18,
+              "endCol": 20,
+              "raw": "20"
+            },
+            "alignItems": {
+              "line": 718,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 719,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "QuickActionCard@app/(tabs)/dashboard.tsx:324": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 324
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.quickActionLabel",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 721,
+          "properties": {
+            "fontSize": {
+              "line": 722,
+              "col": 14,
+              "endCol": 16,
+              "raw": "12"
+            },
+            "fontFamily": {
+              "line": 723,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            },
+            "textAlign": {
+              "line": 725,
+              "col": 15,
+              "endCol": 23,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "InsightCard@app/(tabs)/dashboard.tsx:343": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 343
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.insightCard",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 732,
+          "properties": {
+            "borderWidth": {
+              "line": 734,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderLeftWidth": {
+              "line": 735,
+              "col": 21,
+              "endCol": 22,
+              "raw": "3"
+            },
+            "borderCurve": {
+              "line": 737,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            }
+          }
+        }
+      ]
+    },
+    "InsightCard@app/(tabs)/dashboard.tsx:344": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 344
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.insightHeader",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 741,
+          "properties": {
+            "flexDirection": {
+              "line": 742,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 743,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "InsightCard@app/(tabs)/dashboard.tsx:346": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 346
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.insightTitle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 746,
+          "properties": {
+            "fontSize": {
+              "line": 747,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 748,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "InsightCard@app/(tabs)/dashboard.tsx:348": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 348
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.insightMessage",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 750,
+          "properties": {
+            "fontSize": {
+              "line": 751,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 752,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            },
+            "lineHeight": {
+              "line": 754,
+              "col": 16,
+              "endCol": 18,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:367": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 367
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 766,
+          "properties": {
+            "flexDirection": {
+              "line": 767,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 768,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "borderBottomWidth": {
+              "line": 771,
+              "col": 23,
+              "endCol": 24,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:368": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 368
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentIconCircle",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 774,
+          "properties": {
+            "width": {
+              "line": 775,
+              "col": 11,
+              "endCol": 13,
+              "raw": "34"
+            },
+            "height": {
+              "line": 776,
+              "col": 12,
+              "endCol": 14,
+              "raw": "34"
+            },
+            "borderRadius": {
+              "line": 777,
+              "col": 18,
+              "endCol": 20,
+              "raw": "17"
+            },
+            "alignItems": {
+              "line": 779,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 780,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:371": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 371
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentInfo",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 782,
+          "properties": {
+            "flex": {
+              "line": 783,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 784,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:372": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 372
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentName",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 786,
+          "properties": {
+            "fontSize": {
+              "line": 787,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 788,
+              "col": 16,
+              "endCol": 35,
+              "raw": "'Inter_600SemiBold'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:373": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 373
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentAction",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 791,
+          "properties": {
+            "fontSize": {
+              "line": 792,
+              "col": 14,
+              "endCol": 16,
+              "raw": "11"
+            },
+            "fontFamily": {
+              "line": 793,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:375": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 375
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentStatusBadge",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 796,
+          "properties": {
+            "flexDirection": {
+              "line": 797,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 798,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 799,
+              "col": 9,
+              "endCol": 10,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:376": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 376
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentStatusDot",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 801,
+          "properties": {
+            "width": {
+              "line": 802,
+              "col": 11,
+              "endCol": 12,
+              "raw": "6"
+            },
+            "height": {
+              "line": 803,
+              "col": 12,
+              "endCol": 13,
+              "raw": "6"
+            },
+            "borderRadius": {
+              "line": 804,
+              "col": 18,
+              "endCol": 19,
+              "raw": "3"
+            }
+          }
+        }
+      ]
+    },
+    "AgentRow@app/(tabs)/dashboard.tsx:377": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 377
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.agentStatusText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 806,
+          "properties": {
+            "fontSize": {
+              "line": 807,
+              "col": 14,
+              "endCol": 16,
+              "raw": "10"
+            },
+            "fontFamily": {
+              "line": 808,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:390": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 390
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalRow",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 821,
+          "properties": {
+            "flexDirection": {
+              "line": 822,
+              "col": 19,
+              "endCol": 24,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 823,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:391": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 391
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalInfo",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 826,
+          "properties": {
+            "flex": {
+              "line": 827,
+              "col": 10,
+              "endCol": 11,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 828,
+              "col": 9,
+              "endCol": 10,
+              "raw": "6"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:392": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 392
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalText",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 830,
+          "properties": {
+            "fontSize": {
+              "line": 831,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 832,
+              "col": 16,
+              "endCol": 33,
+              "raw": "'Inter_500Medium'"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:393": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 393
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalProgressBar",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 835,
+          "properties": {
+            "height": {
+              "line": 836,
+              "col": 12,
+              "endCol": 13,
+              "raw": "4"
+            },
+            "borderRadius": {
+              "line": 837,
+              "col": 18,
+              "endCol": 19,
+              "raw": "2"
+            },
+            "overflow": {
+              "line": 839,
+              "col": 14,
+              "endCol": 22,
+              "raw": "'hidden'"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:394": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 394
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalProgressFill",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 841,
+          "properties": {
+            "height": {
+              "line": 842,
+              "col": 12,
+              "endCol": 18,
+              "raw": "'100%'"
+            },
+            "borderRadius": {
+              "line": 843,
+              "col": 18,
+              "endCol": 19,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "GoalRow@app/(tabs)/dashboard.tsx:397": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 397
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.goalPercent",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 845,
+          "properties": {
+            "fontSize": {
+              "line": 846,
+              "col": 14,
+              "endCol": 16,
+              "raw": "13"
+            },
+            "fontFamily": {
+              "line": 847,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            },
+            "minWidth": {
+              "line": 849,
+              "col": 14,
+              "endCol": 16,
+              "raw": "36"
+            },
+            "textAlign": {
+              "line": 850,
+              "col": 15,
+              "endCol": 22,
+              "raw": "'right'"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherWidget@app/(tabs)/dashboard.tsx:404": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 404
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.weatherWidget",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 590,
+          "properties": {
+            "borderWidth": {
+              "line": 592,
+              "col": 17,
+              "endCol": 18,
+              "raw": "1"
+            },
+            "borderCurve": {
+              "line": 595,
+              "col": 17,
+              "endCol": 29,
+              "raw": "'continuous'"
+            },
+            "alignItems": {
+              "line": 598,
+              "col": 16,
+              "endCol": 24,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 599,
+              "col": 9,
+              "endCol": 10,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherWidget@app/(tabs)/dashboard.tsx:406": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 406
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.weatherTemp",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 601,
+          "properties": {
+            "fontSize": {
+              "line": 602,
+              "col": 14,
+              "endCol": 16,
+              "raw": "14"
+            },
+            "fontFamily": {
+              "line": 603,
+              "col": 16,
+              "endCol": 31,
+              "raw": "'Inter_700Bold'"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherWidget@app/(tabs)/dashboard.tsx:407": {
+      "element": {
+        "file": "app/(tabs)/dashboard.tsx",
+        "line": 407
+      },
+      "styles": [
+        {
+          "origin": "stylesheet",
+          "ref": "styles.weatherCondition",
+          "file": "app/(tabs)/dashboard.tsx",
+          "defLine": 607,
+          "properties": {
+            "fontSize": {
+              "line": 608,
+              "col": 14,
+              "endCol": 15,
+              "raw": "9"
+            },
+            "fontFamily": {
+              "line": 609,
+              "col": 16,
+              "endCol": 34,
+              "raw": "'Inter_400Regular'"
+            }
+          }
+        }
+      ]
+    },
     "HelpSupportPage@components/profile/help-support-page.tsx:96": {
       "element": {
         "file": "components/profile/help-support-page.tsx",

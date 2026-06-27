@@ -42,10 +42,6 @@ export default function DashboardScreen() {
     router.push('/(tabs)/reports');
   }, [router]);
 
-  const handleProfileOpen = useCallback(() => {
-    router.push('/(tabs)/profile');
-  }, [router]);
-
   const handleQuickAction = useCallback((route: string) => {
     router.push(route as never);
   }, [router]);
@@ -108,9 +104,6 @@ export default function DashboardScreen() {
       >
         {/* ─── Top Header Bar ───────────────────────────────────────── */}
         <View style={styles.topBar}>
-          <Pressable style={styles.menuButton} onPress={handleProfileOpen}>
-            <Ionicons name="menu" size={24} color={Colors.textPrimary} />
-          </Pressable>
           <Image source={auraLogo} style={styles.topBarLogo} contentFit="contain" />
           <Pressable style={styles.notifButton} onPress={handleNotifications}>
             <Ionicons name="notifications-outline" size={22} color={Colors.textPrimary} />
@@ -476,12 +469,6 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-  },
-  menuButton: {
-    width: 44,
-    height: 44,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   topBarLogo: {
     width: 44,
